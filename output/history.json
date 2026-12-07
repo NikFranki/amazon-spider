@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-07",
   "dates": [
     "2026-06-27",
     "2026-06-28",
@@ -139,11 +139,12 @@
     "2026-12-01",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
   ],
   "products": {
     "B0153V4AOM": {
-      "title": "Nupec 小型犬成犬粮，含Omega-3和6，8公斤装",
+      "title": "Nupec 小型犬成犬粮，含Omega 3和6，8公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -1394,6 +1395,15 @@
           "monthly_sales": 6000,
           "rating": 4.8,
           "reviews": 15841,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 1,
+          "price": 1099.85,
+          "monthly_sales": 6000,
+          "rating": 4.8,
+          "reviews": 15848,
           "variants": 1
         }
       ]
@@ -2651,6 +2661,15 @@
           "rating": 4.6,
           "reviews": 2978,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 5,
+          "price": 936.0,
+          "monthly_sales": 5000,
+          "rating": 4.6,
+          "reviews": 2981,
+          "variants": 1
         }
       ]
     },
@@ -3907,11 +3926,20 @@
           "rating": 4.8,
           "reviews": 8003,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 15,
+          "price": 1779.52,
+          "monthly_sales": 3000,
+          "rating": 4.8,
+          "reviews": 8006,
+          "variants": 1
         }
       ]
     },
     "B0CXYTC8WM": {
-      "title": "Ganador 狗干粮 20kg",
+      "title": "Ganador 狗粮 20kg",
       "brand": "Ganador",
       "history": [
         {
@@ -5162,6 +5190,15 @@
           "monthly_sales": 5000,
           "rating": 4.7,
           "reviews": 1886,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 13,
+          "price": 865.0,
+          "monthly_sales": 5000,
+          "rating": 4.7,
+          "reviews": 1891,
           "variants": 1
         }
       ]
@@ -6419,11 +6456,20 @@
           "rating": 4.8,
           "reviews": 1890,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 10,
+          "price": 842.0,
+          "monthly_sales": 7000,
+          "rating": 4.8,
+          "reviews": 1891,
+          "variants": 1
         }
       ]
     },
     "B01MQFPHMN": {
-      "title": "Ganador 优质成犬 20 kg，小型犬，黑色。包装可能有所不同",
+      "title": "Ganador Premium 成犬 20公斤 小型犬 黑色，包装可能有所不同",
       "brand": "Ganador",
       "history": [
         {
@@ -7675,11 +7721,20 @@
           "rating": 4.8,
           "reviews": 2706,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 11,
+          "price": 1009.0,
+          "monthly_sales": 4000,
+          "rating": 4.8,
+          "reviews": 2708,
+          "variants": 1
         }
       ]
     },
     "B0CYXKNB1Y": {
-      "title": "MESVIER 小中大型犬用胸背带含1.5米牵引绳，可调节反光透气狗胸背，防爆冲遛狗旅行训练狗狗配件",
+      "title": "MESVIER 中小大型犬用胸背带含1.5米牵引绳，可调节反光透气狗狗胸背，防爆冲胸背带，适用于散步、旅行、训练及狗狗配件",
       "brand": "MESVIER",
       "history": [
         {
@@ -8760,11 +8815,20 @@
           "rating": 4.7,
           "reviews": 10100,
           "variants": 52
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 4,
+          "price": 249.0,
+          "monthly_sales": 400,
+          "rating": 4.7,
+          "reviews": 10109,
+          "variants": 52
         }
       ]
     },
     "B0153V49XO": {
-      "title": "Nupec 小型成犬狗粮，含 Omega 3 和 6，2 kg 装",
+      "title": "Nupec 小型犬成犬狗粮，含Omega 3和6，2公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -10016,11 +10080,20 @@
           "rating": 4.8,
           "reviews": 8615,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 8,
+          "price": 348.98,
+          "monthly_sales": 4000,
+          "rating": 4.8,
+          "reviews": 8619,
+          "variants": 1
         }
       ]
     },
     "B00NABTG60": {
-      "title": "Amazon Basics - 狗狗拾便袋，带分配器，黑色，600只（40卷），升级防漏，无香型，含牵引绳夹",
+      "title": "Amazon Basics 狗狗拾便袋，带分配器，黑色，600只（40卷），升级防漏，无香型，含牵引绳夹",
       "brand": "Amazon Basics",
       "history": [
         {
@@ -10713,6 +10786,15 @@
           "monthly_sales": 1000,
           "rating": 4.9,
           "reviews": 241552,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 3,
+          "price": 266.03,
+          "monthly_sales": 1000,
+          "rating": 4.9,
+          "reviews": 241674,
           "variants": 5
         }
       ]
@@ -11583,11 +11665,20 @@
           "rating": 4.8,
           "reviews": 268,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 39,
+          "price": 1017.0,
+          "monthly_sales": 900,
+          "rating": 4.8,
+          "reviews": 269,
+          "variants": 1
         }
       ]
     },
     "B01N0AG6OF": {
-      "title": "Ganador Premium 幼犬粮 20 公斤，适用中型和大型犬。包装可能有所不同",
+      "title": "Ganador Premium 幼犬粮 20 kg，适用中型和大型犬。包装可能有所不同",
       "brand": "Ganador",
       "history": [
         {
@@ -12839,11 +12930,20 @@
           "rating": 4.7,
           "reviews": 4878,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 25,
+          "price": 1075.0,
+          "monthly_sales": 3000,
+          "rating": 4.7,
+          "reviews": 4879,
+          "variants": 1
         }
       ]
     },
     "B07XZHXZW4": {
-      "title": "HI MULTI PRO 成犬优质狗粮 25kg 含益生菌和高生物价蛋白",
+      "title": "HI MULTI PRO 成犬优质粮 25kg，含益生菌和高生物价值蛋白",
       "brand": "HI MULTI PRO",
       "history": [
         {
@@ -14086,11 +14186,20 @@
           "rating": 4.6,
           "reviews": 6649,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 28,
+          "price": 1154.0,
+          "monthly_sales": 2000,
+          "rating": 4.6,
+          "reviews": 6650,
+          "variants": 3
         }
       ]
     },
     "B01FVRF920": {
-      "title": "Barkys 80136100614 肉干棒 肉条 1公斤，1件，小号",
+      "title": "Barkys 80136100614 肉干条 1公斤，1件，小号",
       "brand": "BARKYS",
       "history": [
         {
@@ -15342,11 +15451,20 @@
           "rating": 4.8,
           "reviews": 1610,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 26,
+          "price": 204.28,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 1613,
+          "variants": 1
         }
       ]
     },
     "B01N30FXOM": {
-      "title": "Purina Dog Chow 牛肉鸡肉味 成犬迷你/小型犬狗粮 7.5kg",
+      "title": "普瑞纳康多乐牛肉鸡肉成犬小型犬狗粮7.5公斤",
       "brand": "Dog Chow",
       "history": [
         {
@@ -16598,6 +16716,15 @@
           "rating": 4.8,
           "reviews": 5032,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 9,
+          "price": 328.45,
+          "monthly_sales": 6000,
+          "rating": 4.8,
+          "reviews": 5039,
+          "variants": 1
         }
       ]
     },
@@ -17827,6 +17954,15 @@
           "rating": 4.7,
           "reviews": 3218,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 24,
+          "price": 579.0,
+          "monthly_sales": 1000,
+          "rating": 4.7,
+          "reviews": 3224,
+          "variants": 3
         }
       ]
     },
@@ -18804,7 +18940,7 @@
       ]
     },
     "B01FUDI7F6": {
-      "title": "Nupec 老年犬狗粮，15公斤装",
+      "title": "Nupec 老年犬狗粮 15公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -20056,11 +20192,20 @@
           "rating": 4.8,
           "reviews": 5239,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 42,
+          "price": 1995.76,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 5241,
+          "variants": 3
         }
       ]
     },
     "B0CF4BLG83": {
-      "title": "Dogelthy Mobility 犬用软骨保护粉状补充剂",
+      "title": "Dogelthy Mobility 犬用软骨保护粉补充剂",
       "brand": "Dogelthy",
       "history": [
         {
@@ -21312,11 +21457,20 @@
           "rating": 4.6,
           "reviews": 2174,
           "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 27,
+          "price": 1047.0,
+          "monthly_sales": 1000,
+          "rating": 4.6,
+          "reviews": 2175,
+          "variants": 4
         }
       ]
     },
     "B0153V7ZTO": {
-      "title": "普瑞纳康多乐牛肉鸡肉成犬狗粮 7.5kg",
+      "title": "普瑞纳康多乐牛肉鸡肉成犬狗粮7.5kg",
       "brand": "Dog Chow",
       "history": [
         {
@@ -22567,6 +22721,15 @@
           "monthly_sales": 4000,
           "rating": 4.8,
           "reviews": 4239,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 12,
+          "price": 328.45,
+          "monthly_sales": 4000,
+          "rating": 4.8,
+          "reviews": 4243,
           "variants": 1
         }
       ]
@@ -23824,11 +23987,20 @@
           "rating": 4.8,
           "reviews": 4303,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 29,
+          "price": 1309.98,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 4303,
+          "variants": 1
         }
       ]
     },
     "B01FUDI7OC": {
-      "title": "Nupec 狗粮，体重控制，适用于超重或肥胖犬的营养配方，15公斤装。",
+      "title": "Nupec 体重控制犬粮，适用于超重或肥胖犬，15公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -25080,6 +25252,15 @@
           "rating": 4.8,
           "reviews": 3966,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 31,
+          "price": 2094.1,
+          "monthly_sales": 900,
+          "rating": 4.8,
+          "reviews": 3967,
+          "variants": 3
         }
       ]
     },
@@ -25170,7 +25351,7 @@
       ]
     },
     "B09R93SSD5": {
-      "title": "普瑞纳Beneful亮泽健康三文鱼成犬狗粮10公斤",
+      "title": "普瑞纳Beneful健康亮丽三文鱼成犬粮10公斤",
       "brand": "PURINA",
       "history": [
         {
@@ -26422,11 +26603,20 @@
           "rating": 4.8,
           "reviews": 4339,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 6,
+          "price": 598.0,
+          "monthly_sales": 4000,
+          "rating": 4.8,
+          "reviews": 4344,
+          "variants": 1
         }
       ]
     },
     "B0153V43UI": {
-      "title": "Nupec 成犬狗粮，含Omega 3和6，5公斤装",
+      "title": "Nupec 成年犬狗粮，含Omega 3和6，5公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -27516,11 +27706,20 @@
           "rating": 4.8,
           "reviews": 4081,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 23,
+          "price": 645.0,
+          "monthly_sales": 900,
+          "rating": 4.8,
+          "reviews": 4081,
+          "variants": 3
         }
       ]
     },
     "B09R916GQ3": {
-      "title": "普瑞纳Beneful原味牛肉成犬全犬种狗粮10kg",
+      "title": "Purina Beneful 原味肉类成犬全犬种狗粮 10kg",
       "brand": "WeTap",
       "history": [
         {
@@ -28772,6 +28971,15 @@
           "rating": 4.8,
           "reviews": 2710,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 18,
+          "price": 495.2,
+          "monthly_sales": 2000,
+          "rating": 4.8,
+          "reviews": 2717,
+          "variants": 1
         }
       ]
     },
@@ -29177,7 +29385,7 @@
       ]
     },
     "B003CL6Q84": {
-      "title": "希尔思科学配方小型及迷你成犬犬粮 7kg",
+      "title": "希尔思科学饮食 小型及迷你犬成犬粮 7kg",
       "brand": "Hill's Science Diet",
       "history": [
         {
@@ -30429,11 +30637,20 @@
           "rating": 4.8,
           "reviews": 10870,
           "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 32,
+          "price": 1304.27,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 10874,
+          "variants": 2
         }
       ]
     },
     "B071HPBSHV": {
-      "title": "Amazon Basics 公狗纸尿裤，30片装，小号，超强吸水一次性包裹，安全贴合，防漏舒适",
+      "title": "Amazon Basics 公狗纸尿裤，30片装，小号，超强吸水一次性包裹，贴合稳固，防漏舒适",
       "brand": "Amazon Basics",
       "history": [
         {
@@ -31685,11 +31902,20 @@
           "rating": 4.5,
           "reviews": 32191,
           "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 43,
+          "price": 400.53,
+          "monthly_sales": 700,
+          "rating": 4.5,
+          "reviews": 32195,
+          "variants": 4
         }
       ]
     },
     "B01FKNX3FU": {
-      "title": "Ganador 成犬小型犬粮 20公斤 蓝色",
+      "title": "Ganador 小型犬成犬粮 20公斤 蓝色",
       "brand": "Ganador",
       "history": [
         {
@@ -32923,11 +33149,20 @@
           "rating": 4.8,
           "reviews": 1589,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 75,
+          "price": 1025.0,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 1590,
+          "variants": 1
         }
       ]
     },
     "B01M8G9HYE": {
-      "title": "Nupec PENU7138 - AAAAAA 犬用放松奖励零食，180克（包装可能有所不同）",
+      "title": "Nupec PENU7138 - AAAAAA Relax 犬用零食，180克（包装可能有所不同）",
       "brand": "Nupec",
       "history": [
         {
@@ -33549,11 +33784,20 @@
           "rating": 4.6,
           "reviews": 5547,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 83,
+          "price": 143.21,
+          "monthly_sales": 1000,
+          "rating": 4.6,
+          "reviews": 5550,
+          "variants": 1
         }
       ]
     },
     "B0CK32S653": {
-      "title": "Waggys 天然无谷三文鱼狗零食块",
+      "title": "Waggys 三文鱼粒天然无谷物狗零食",
       "brand": "WAGGY´S",
       "history": [
         {
@@ -34804,6 +35048,15 @@
           "monthly_sales": 1000,
           "rating": 4.6,
           "reviews": 764,
+          "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 44,
+          "price": 189.0,
+          "monthly_sales": 1000,
+          "rating": 4.6,
+          "reviews": 768,
           "variants": 2
         }
       ]
@@ -36304,7 +36557,7 @@
       ]
     },
     "B07NSD6XW3": {
-      "title": "Nupec 小型老年犬干粮，2公斤，1包",
+      "title": "Nupec 小型犬老年犬干粮，2公斤，1包",
       "brand": "Nupec",
       "history": [
         {
@@ -37556,11 +37809,20 @@
           "rating": 4.9,
           "reviews": 2315,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 62,
+          "price": 457.98,
+          "monthly_sales": 1000,
+          "rating": 4.9,
+          "reviews": 2318,
+          "variants": 1
         }
       ]
     },
     "B07PY5FGR1": {
-      "title": "Cloralex 宠物除臭剂 3.75升",
+      "title": "Cloralex宠物除臭剂 3.75升",
       "brand": "Cloralex",
       "history": [
         {
@@ -38812,11 +39074,20 @@
           "rating": 4.8,
           "reviews": 2578,
           "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 66,
+          "price": 102.0,
+          "monthly_sales": 1000,
+          "rating": 4.8,
+          "reviews": 2579,
+          "variants": 2
         }
       ]
     },
     "B0D81FZFBS": {
-      "title": "Ganador Premium 鸡肉三文鱼湿狗粮",
+      "title": "Ganador优质鸡肉三文鱼狗湿粮",
       "brand": "Ganador",
       "history": [
         {
@@ -39356,6 +39627,15 @@
           "monthly_sales": 800,
           "rating": 4.6,
           "reviews": 181,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 70,
+          "price": 231.0,
+          "monthly_sales": 800,
+          "rating": 4.6,
+          "reviews": 182,
           "variants": 1
         }
       ]
@@ -40883,7 +41163,7 @@
       ]
     },
     "B09Y1R1GWL": {
-      "title": "Pedigree 小型犬牛肉菲力味狗用湿粮包，含天然成分、蛋白质和纤维，24包，每包100g",
+      "title": "宝路小型犬牛肉柳味湿粮包，天然食材，含蛋白质与纤维，24包，每包100g",
       "brand": "Pedigree",
       "history": [
         {
@@ -42000,6 +42280,15 @@
           "rating": 4.8,
           "reviews": 991,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 19,
+          "price": 228.0,
+          "monthly_sales": 3000,
+          "rating": 4.8,
+          "reviews": 993,
+          "variants": 1
         }
       ]
     },
@@ -42149,7 +42438,7 @@
       ]
     },
     "B0088LIINY": {
-      "title": "Earth Rated - 狗狗拾便袋，8卷共120个，薰衣草香味",
+      "title": "Earth Rated - 狗狗拾便袋，8卷共120个，薰衣草香型",
       "brand": "Earth Rated",
       "history": [
         {
@@ -43400,6 +43689,15 @@
           "monthly_sales": 1000,
           "rating": 4.9,
           "reviews": 215730,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 21,
+          "price": 131.0,
+          "monthly_sales": 1000,
+          "rating": 4.9,
+          "reviews": 215768,
           "variants": 5
         }
       ]
@@ -44995,7 +45293,7 @@
       ]
     },
     "B07TGKCWWP": {
-      "title": "Fancy Pets 狗用一次性纸尿裤 CH | 超强吸收 | 12片 | 适用于失禁、训练和发情期 | 舒适可调节",
+      "title": "Fancy Pets 狗狗一次性纸尿裤 CH | 超强吸水 | 12片 | 适用于失禁、训练和发情期 | 舒适可调节",
       "brand": "Fancy Pets",
       "history": [
         {
@@ -46148,11 +46446,20 @@
           "rating": 4.5,
           "reviews": 1254,
           "variants": 10
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 17,
+          "price": 137.61,
+          "monthly_sales": 800,
+          "rating": 4.5,
+          "reviews": 1254,
+          "variants": 10
         }
       ]
     },
     "B09232RF2N": {
-      "title": "Perfect Sense 老年犬粮 3 kg | 含氨基葡萄糖和软骨素的天然犬粮颗粒 | 适合老年犬 | 小型犬",
+      "title": "Perfect Sense 老年犬粮 3kg | 含氨基葡萄糖和软骨素的天然犬粮颗粒 | 适合老年犬 | 小型犬",
       "brand": "Perfect Sense",
       "history": [
         {
@@ -47134,6 +47441,15 @@
           "rating": 4.7,
           "reviews": 734,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 71,
+          "price": 449.0,
+          "monthly_sales": 300,
+          "rating": 4.7,
+          "reviews": 734,
+          "variants": 3
         }
       ]
     },
@@ -47355,7 +47671,7 @@
       ]
     },
     "B0153V47YU": {
-      "title": "Nupec 小型犬幼犬狗粮，含维生素E和硒，2公斤装",
+      "title": "Nupec 小型犬幼犬粮 含维生素E和硒 2kg",
       "brand": "Nupec",
       "history": [
         {
@@ -48571,6 +48887,15 @@
           "rating": 4.8,
           "reviews": 3204,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 80,
+          "price": 400.98,
+          "monthly_sales": 800,
+          "rating": 4.8,
+          "reviews": 3206,
+          "variants": 1
         }
       ]
     },
@@ -49521,11 +49846,20 @@
           "rating": 4.7,
           "reviews": 617,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 88,
+          "price": 328.45,
+          "monthly_sales": 0,
+          "rating": 4.7,
+          "reviews": 617,
+          "variants": 1
         }
       ]
     },
     "B09Y1RNQXL": {
-      "title": "宝路 小型犬鸡肉味狗粮湿包，含天然成分、蛋白质和纤维，24包，每包100克",
+      "title": "宝路小型犬鸡肉味湿粮包，含天然成分、蛋白质和纤维，24包，每包100克",
       "brand": "Pedigree",
       "history": [
         {
@@ -50335,6 +50669,15 @@
           "monthly_sales": 500,
           "rating": 4.8,
           "reviews": 651,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 94,
+          "price": 232.13,
+          "monthly_sales": 600,
+          "rating": 4.8,
+          "reviews": 661,
           "variants": 1
         }
       ]
@@ -53772,7 +54115,7 @@
       ]
     },
     "B0CN7CRSLH": {
-      "title": "Raganet 宠物罩，汽车座椅套、沙发套，适合猫狗，适用于后排座椅、后备箱或沙发，尺寸：137*147*40cm，防水（全黑）",
+      "title": "Raganet 宠物垫，汽车座椅及沙发罩，适用于猫狗，可用于后排座椅、后备箱或沙发，尺寸：137*147*40cm，防水（全黑色）",
       "brand": "Raganet",
       "history": [
         {
@@ -54853,6 +55196,15 @@
           "rating": 4.2,
           "reviews": 1836,
           "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 56,
+          "price": 198.0,
+          "monthly_sales": 700,
+          "rating": 4.2,
+          "reviews": 1837,
+          "variants": 2
         }
       ]
     },
@@ -55083,7 +55435,7 @@
       ]
     },
     "B09WP12B7N": {
-      "title": "宝路 狗用湿粮包 羊肉味肉片 含天然食材、蛋白质和纤维 24包 每包100g",
+      "title": "宝路 狗用羊肉味肉片湿粮包，含天然成分、蛋白质和纤维，24包，每包100克",
       "brand": "Pedigree",
       "history": [
         {
@@ -55840,11 +56192,20 @@
           "rating": 4.8,
           "reviews": 837,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 61,
+          "price": 232.13,
+          "monthly_sales": 900,
+          "rating": 4.8,
+          "reviews": 840,
+          "variants": 1
         }
       ]
     },
     "B0BQTFBXHP": {
-      "title": "希尔思Science Diet 7+ 小型犬小颗粒狗粮 6.8kg",
+      "title": "希尔思科学配方7岁以上小颗粒犬粮6.8kg",
       "brand": "Hill's Science Diet",
       "history": [
         {
@@ -57096,12 +57457,21 @@
           "rating": 4.7,
           "reviews": 507,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 59,
+          "price": 1353.06,
+          "monthly_sales": 1000,
+          "rating": 4.7,
+          "reviews": 509,
+          "variants": 1
         }
       ]
     },
     "B09Z6QHGTG": {
-      "title": "猫狗LED灯指甲剪：照亮指甲或血线，修剪更安全。超锋利刀片适合厚指甲，快速感应避免过度修剪。适合猫狗使用。",
-      "brand": "Elvess",
+      "title": "",
+      "brand": "",
       "history": [
         {
           "date": "2026-06-27",
@@ -58298,6 +58668,15 @@
           "rating": 4.7,
           "reviews": 1793,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 96,
+          "price": 0.0,
+          "monthly_sales": 0,
+          "rating": 0.0,
+          "reviews": 0,
+          "variants": 0
         }
       ]
     },
@@ -58640,7 +59019,7 @@
       ]
     },
     "B0723HRWJW": {
-      "title": "Nature's Miracle 犬用顽固污渍异味强效去除剂 946ml",
+      "title": "Nature's Miracle 狗狗顽固污渍异味强效去除剂 946ml",
       "brand": "Nature's Miracle",
       "history": [
         {
@@ -59891,6 +60270,15 @@
           "monthly_sales": 1000,
           "rating": 4.4,
           "reviews": 23972,
+          "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 76,
+          "price": 299.0,
+          "monthly_sales": 1000,
+          "rating": 4.4,
+          "reviews": 23990,
           "variants": 3
         }
       ]
@@ -62608,7 +62996,7 @@
       ]
     },
     "B003CLAJ1E": {
-      "title": "希尔思科学配方小型迷你颗粒老年犬鸡肉味狗粮2Kg",
+      "title": "希尔思科学饮食小型迷你颗粒老年犬鸡肉味狗粮2kg",
       "brand": "Hill's Science Diet",
       "history": [
         {
@@ -63860,11 +64248,20 @@
           "rating": 4.8,
           "reviews": 3351,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 53,
+          "price": 505.68,
+          "monthly_sales": 900,
+          "rating": 4.8,
+          "reviews": 3352,
+          "variants": 1
         }
       ]
     },
     "B07L9JHXJR": {
-      "title": "荒野盛宴太平洋溪流狗粮",
+      "title": "荒野盛宴太平洋沿岸狗粮",
       "brand": "Taste Of The Wild",
       "history": [
         {
@@ -65035,6 +65432,15 @@
           "rating": 4.7,
           "reviews": 6709,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 57,
+          "price": 1599.0,
+          "monthly_sales": 1000,
+          "rating": 4.6,
+          "reviews": 6711,
+          "variants": 1
         }
       ]
     },
@@ -65746,7 +66152,7 @@
       ]
     },
     "B074M2D1LJ": {
-      "title": "Perfect Sense 中大型成年犬优质狗粮 MLB 15kg - 100%天然，含Omega 3、益生元和抗氧化剂 - 高消化率",
+      "title": "Perfect Sense 优质成犬粮 中大型犬 15公斤 - 100%天然，含欧米伽3、益生元和抗氧化剂 - 高消化性",
       "brand": "Perfect Sense",
       "history": [
         {
@@ -66944,11 +67350,20 @@
           "rating": 4.6,
           "reviews": 734,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 72,
+          "price": 1599.0,
+          "monthly_sales": 400,
+          "rating": 4.6,
+          "reviews": 734,
+          "variants": 3
         }
       ]
     },
     "B01EY98NDS": {
-      "title": "Nupec 敏感型狗粮，过敏控制，15公斤装",
+      "title": "Nupec 狗粮，Sensitive，过敏控制，15公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -67353,6 +67768,15 @@
           "monthly_sales": 600,
           "rating": 4.8,
           "reviews": 2281,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 93,
+          "price": 2091.45,
+          "monthly_sales": 600,
+          "rating": 4.8,
+          "reviews": 2282,
           "variants": 1
         }
       ]
@@ -71253,7 +71677,7 @@
       ]
     },
     "B08WLPDWV6": {
-      "title": "Barkys Biscuit 狗狗零食含 Omega 3 和 6，2.5 千克",
+      "title": "Barkys Biscuit 含Omega 3和6的狗狗零食 2.5 kg",
       "brand": "Cowjag",
       "history": [
         {
@@ -72117,6 +72541,15 @@
           "monthly_sales": 800,
           "rating": 4.8,
           "reviews": 1005,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 85,
+          "price": 375.0,
+          "monthly_sales": 800,
+          "rating": 4.8,
+          "reviews": 1006,
           "variants": 1
         }
       ]
@@ -73965,7 +74398,7 @@
       ]
     },
     "B0F96F3XWF": {
-      "title": "King Dog & Cat 狗狗训练尿垫 Clean Pet，40片装，60×60厘米，6层超强吸水，卫生呵护",
+      "title": "King Dog & Cat 宠物训练尿垫 Clean Pet，40片，60×60厘米，6层超强吸水卫生狗垫",
       "brand": "King Dog & Cat",
       "history": [
         {
@@ -75016,6 +75449,15 @@
           "rank": 47,
           "price": 295.0,
           "monthly_sales": 400,
+          "rating": 4.4,
+          "reviews": 14,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 45,
+          "price": 295.0,
+          "monthly_sales": 500,
           "rating": 4.4,
           "reviews": 14,
           "variants": 1
@@ -79101,7 +79543,7 @@
       ]
     },
     "B0GWHHR2P1": {
-      "title": "战术狗项圈，犬用训练，粉色，L码",
+      "title": "战术犬用训练项圈，粉色，L码",
       "brand": "DAQI",
       "history": [
         {
@@ -79687,6 +80129,15 @@
           "monthly_sales": 200,
           "rating": 4.7,
           "reviews": 1073,
+          "variants": 15
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 50,
+          "price": 188.0,
+          "monthly_sales": 200,
+          "rating": 4.7,
+          "reviews": 1075,
           "variants": 15
         }
       ]
@@ -80364,7 +80815,7 @@
       ]
     },
     "B0BBSK2RSM": {
-      "title": "宝路高蛋白成犬粮，24包，猪牛肉味，每包85克，含蛋白质、抗氧化剂和维生素E",
+      "title": "宝路高蛋白成犬粮，24袋装，猪肉牛肉味，每袋85克，含蛋白质、抗氧化剂和维生素E",
       "brand": "Pedigree",
       "history": [
         {
@@ -80654,11 +81105,20 @@
           "rating": 4.8,
           "reviews": 644,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 77,
+          "price": 212.78,
+          "monthly_sales": 800,
+          "rating": 4.8,
+          "reviews": 645,
+          "variants": 1
         }
       ]
     },
     "B08B1XD455": {
-      "title": "Medical Solutions Fancy Pets 猫狗可调伊丽莎白圈 – 术后防护防止舔抓伤口 – 2号（25厘米）",
+      "title": "Medical Solutions Fancy Pets 猫狗可调节伊丽莎白圈 – 术后防护防止舔咬抓挠伤口 – 2号（25厘米）",
       "brand": "Fancy Pets",
       "history": [
         {
@@ -81010,6 +81470,15 @@
           "monthly_sales": 100,
           "rating": 4.4,
           "reviews": 3167,
+          "variants": 11
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 87,
+          "price": 95.21,
+          "monthly_sales": 100,
+          "rating": 4.4,
+          "reviews": 3170,
           "variants": 11
         }
       ]
@@ -82401,7 +82870,7 @@
       ]
     },
     "B09KQVCC67": {
-      "title": "Nature's Miracle 狗狗尿液及污渍酶分解剂 946毫升",
+      "title": "Nature's Miracle 狗用尿液污渍酶解清除剂 946毫升",
       "brand": "Nature's Miracle",
       "history": [
         {
@@ -83582,6 +84051,15 @@
           "rating": 4.3,
           "reviews": 5073,
           "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 89,
+          "price": 315.0,
+          "monthly_sales": 1000,
+          "rating": 4.3,
+          "reviews": 5098,
+          "variants": 3
         }
       ]
     },
@@ -84298,6 +84776,15 @@
           "monthly_sales": 1000,
           "rating": 4.5,
           "reviews": 1636,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 68,
+          "price": 68.08,
+          "monthly_sales": 1000,
+          "rating": 4.5,
+          "reviews": 1639,
           "variants": 1
         }
       ]
@@ -86529,7 +87016,7 @@
       ]
     },
     "B0855ND74T": {
-      "title": "PetLovers 600张衣物粘毛器套装 - 超粘粘毛滚筒，宠物毛发去除滚筒 - 6件装",
+      "title": "PetLovers 600张衣物粘毛纸套装 - 超粘粘毛滚筒，宠物毛发去除滚筒 - 6件装",
       "brand": "PetLovers",
       "history": [
         {
@@ -87602,11 +88089,20 @@
           "rating": 4.7,
           "reviews": 37431,
           "variants": 6
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 52,
+          "price": 479.0,
+          "monthly_sales": 500,
+          "rating": 4.7,
+          "reviews": 37448,
+          "variants": 6
         }
       ]
     },
     "B0FSYB4CW1": {
-      "title": "2只装宠物狗可调节耳罩，黑色，护耳头套，静音安抚设计，洗澡美容用",
+      "title": "2件装狗狗可调节耳罩，黑色，护耳头套，静音舒缓设计，适用于洗澡清洁",
       "brand": "OSALOLO",
       "history": [
         {
@@ -87707,6 +88203,15 @@
           "rating": 4.1,
           "reviews": 37,
           "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 55,
+          "price": 199.0,
+          "monthly_sales": 100,
+          "rating": 4.0,
+          "reviews": 76,
+          "variants": 3
         }
       ]
     },
@@ -88146,7 +88651,7 @@
       ]
     },
     "B0BPN22XQT": {
-      "title": "Platina Plus 宠物异味去除剂 - 超浓缩 - 可洗100次 - 去除污渍 - 适用于室外、室内、织物和家具（500ml）",
+      "title": "Platina Plus 宠物异味去除剂 - 超浓缩 - 可洗涤100次 - 去污渍 - 适用于室内外、织物及家具（500ml）",
       "brand": "PLATINA",
       "history": [
         {
@@ -89029,6 +89534,15 @@
           "monthly_sales": 700,
           "rating": 4.5,
           "reviews": 998,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 74,
+          "price": 290.0,
+          "monthly_sales": 700,
+          "rating": 4.5,
+          "reviews": 1001,
           "variants": 1
         }
       ]
@@ -91796,6 +92310,15 @@
           "rating": 4.6,
           "reviews": 10551,
           "variants": 46
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 14,
+          "price": 269.1,
+          "monthly_sales": 400,
+          "rating": 4.6,
+          "reviews": 10612,
+          "variants": 38
         }
       ]
     },
@@ -92805,7 +93328,7 @@
       ]
     },
     "B016C6EJ4S": {
-      "title": "Amazon Basics 狗狗和幼犬吸水尿垫，5层防漏设计，速干，训练用，71 x 86 厘米（超大号），40片装，蓝白配色",
+      "title": "Amazon Basics 狗狗和幼犬吸水垫，5层防漏设计，速干，训练用，71 x 86 厘米（超大号），40片装，蓝白",
       "brand": "Amazon Basics",
       "history": [
         {
@@ -93418,6 +93941,15 @@
           "monthly_sales": 800,
           "rating": 4.5,
           "reviews": 216234,
+          "variants": 6
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 37,
+          "price": 654.9,
+          "monthly_sales": 600,
+          "rating": 4.5,
+          "reviews": 216241,
           "variants": 6
         }
       ]
@@ -94309,6 +94841,15 @@
           "monthly_sales": 500,
           "rating": 4.8,
           "reviews": 363,
+          "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 58,
+          "price": 239.3,
+          "monthly_sales": 500,
+          "rating": 4.8,
+          "reviews": 364,
           "variants": 2
         }
       ]
@@ -95391,7 +95932,7 @@
       ]
     },
     "B008OV91VQ": {
-      "title": "希尔思科学饮食狗零食鸡肉味200克",
+      "title": "希尔思科学配方狗零食鸡肉味200克",
       "brand": "Hill's",
       "history": [
         {
@@ -96239,6 +96780,15 @@
           "rating": 4.7,
           "reviews": 2203,
           "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 49,
+          "price": 180.0,
+          "monthly_sales": 600,
+          "rating": 4.7,
+          "reviews": 2205,
+          "variants": 4
         }
       ]
     },
@@ -96959,11 +97509,20 @@
           "rating": 4.3,
           "reviews": 6006,
           "variants": 12
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 67,
+          "price": 349.99,
+          "monthly_sales": 300,
+          "rating": 4.3,
+          "reviews": 6010,
+          "variants": 11
         }
       ]
     },
     "B00NLMJ6F4": {
-      "title": "维克 Virbac Nutri-Plus Gel 营养补充剂 120g 犬猫通用",
+      "title": "维巴克 Nutri-Plus 凝胶营养补充剂 120克 犬猫适用",
       "brand": "Virbac",
       "history": [
         {
@@ -98094,6 +98653,15 @@
         {
           "date": "2026-12-05",
           "rank": 43,
+          "price": 298.99,
+          "monthly_sales": 1000,
+          "rating": 4.9,
+          "reviews": 401,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 48,
           "price": 298.99,
           "monthly_sales": 1000,
           "rating": 4.9,
@@ -101988,7 +102556,7 @@
       ]
     },
     "B07BDVS94Q": {
-      "title": "Perfect Sense 成犬粮 SB 3千克",
+      "title": "Perfect Sense 成犬粮 SB 3 kg",
       "brand": "Perfect Sense",
       "history": [
         {
@@ -102507,6 +103075,15 @@
         {
           "date": "2026-12-05",
           "rank": 74,
+          "price": 399.0,
+          "monthly_sales": 200,
+          "rating": 4.7,
+          "reviews": 863,
+          "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 69,
           "price": 399.0,
           "monthly_sales": 200,
           "rating": 4.7,
@@ -103170,7 +103747,7 @@
       ]
     },
     "B097XKNS73": {
-      "title": "普瑞纳Pro Plan Optistart成犬湿粮 肉味 24包×85g",
+      "title": "普瑞纳冠能 Optistart 成犬湿粮 肉味 24包 85g",
       "brand": "PURINA",
       "history": [
         {
@@ -103324,6 +103901,15 @@
           "monthly_sales": 500,
           "rating": 4.7,
           "reviews": 1583,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 82,
+          "price": 630.0,
+          "monthly_sales": 500,
+          "rating": 4.7,
+          "reviews": 1584,
           "variants": 1
         }
       ]
@@ -103818,7 +104404,7 @@
       ]
     },
     "B0CZPKZSWJ": {
-      "title": "Fancy Pets 黑色绳索狗牵引绳 1.60米",
+      "title": "Fancy Pets 黑色绳索狗牵引绳 1.6米",
       "brand": "Fancy Pets",
       "history": [
         {
@@ -103887,6 +104473,15 @@
         {
           "date": "2026-12-05",
           "rank": 91,
+          "price": 129.0,
+          "monthly_sales": 300,
+          "rating": 4.5,
+          "reviews": 525,
+          "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 100,
           "price": 129.0,
           "monthly_sales": 300,
           "rating": 4.5,
@@ -105180,7 +105775,7 @@
       ]
     },
     "B0F83SSBC2": {
-      "title": "成年中型及大型犬粮 20 kg",
+      "title": "成年中大型犬成犬粮 20公斤",
       "brand": "Prime Care",
       "history": [
         {
@@ -105344,11 +105939,20 @@
           "rating": 4.6,
           "reviews": 59,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 92,
+          "price": 999.0,
+          "monthly_sales": 300,
+          "rating": 4.6,
+          "reviews": 126,
+          "variants": 3
         }
       ]
     },
     "B0D43R8KKL": {
-      "title": "Fancy Pets MS 犬猫用三文鱼油 250ml - 含DHA和EPA的Omega 3 - 健康皮肤、亮泽毛发、强健免疫系统",
+      "title": "Fancy Pets MS 犬猫用三文鱼油 250ml - 含DHA和EPA的Omega-3 - 健康皮肤、亮泽毛发、强健免疫系统",
       "brand": "Medical Solutions",
       "history": [
         {
@@ -106249,6 +106853,15 @@
           "monthly_sales": 2000,
           "rating": 4.6,
           "reviews": 2316,
+          "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 16,
+          "price": 149.0,
+          "monthly_sales": 2000,
+          "rating": 4.6,
+          "reviews": 2330,
           "variants": 3
         }
       ]
@@ -111084,7 +111697,7 @@
       ]
     },
     "B09V3K7SKQ": {
-      "title": "宝路高蛋白成犬狗粮，牛肉鸡肉味，含维生素和Omega-6的全价犬粮，18千克",
+      "title": "宝路高蛋白成犬狗粮，牛肉鸡肉味，含高蛋白、维生素和Omega 6的全价犬粮，18 kg",
       "brand": "Pedigree",
       "history": [
         {
@@ -111455,6 +112068,15 @@
           "rating": 4.7,
           "reviews": 814,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 84,
+          "price": 640.32,
+          "monthly_sales": 800,
+          "rating": 4.7,
+          "reviews": 814,
+          "variants": 1
         }
       ]
     },
@@ -111663,7 +112285,7 @@
       ]
     },
     "B075NBKBBR": {
-      "title": "Cesar 成年犬湿粮，牛肉汁口味，24袋装，每袋75克。",
+      "title": "Cesar - 成犬湿粮，牛肉汁风味，24包，每包75克",
       "brand": "Cesar",
       "history": [
         {
@@ -111889,6 +112511,15 @@
           "monthly_sales": 300,
           "rating": 4.7,
           "reviews": 822,
+          "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 40,
+          "price": 239.3,
+          "monthly_sales": 500,
+          "rating": 4.7,
+          "reviews": 850,
           "variants": 4
         }
       ]
@@ -112650,7 +113281,7 @@
       ]
     },
     "B0F2M6YFMW": {
-      "title": "2合1猫狗指甲剪，带LED灯和指甲锉，照亮指甲或血线，确保安全修剪，避免过度剪切，快速裁剪，易于操作。",
+      "title": "2合1猫狗指甲剪，带LED灯和指甲锉，可照亮指甲或血线，安全修剪避免剪过头，快速轻松修剪",
       "brand": "MXHIGO",
       "history": [
         {
@@ -112720,6 +113351,15 @@
           "date": "2026-12-05",
           "rank": 84,
           "price": 109.86,
+          "monthly_sales": 400,
+          "rating": 4.4,
+          "reviews": 130,
+          "variants": 2
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 73,
+          "price": 149.99,
           "monthly_sales": 400,
           "rating": 4.4,
           "reviews": 130,
@@ -113571,7 +114211,7 @@
       ]
     },
     "B0DC2QPR5B": {
-      "title": "DASKING 狗狗玩具，啃咬玩具，狗狗绳结玩具，玩耍清洁牙齿，狗狗玩具套装，狗狗互动玩具",
+      "title": "DASKING 狗狗玩具 啃咬玩具 狗狗绳结玩具 可玩耍洁齿 狗玩具套装 互动狗狗玩具",
       "brand": "DASKING",
       "history": [
         {
@@ -113860,6 +114500,15 @@
           "monthly_sales": 800,
           "rating": 4.7,
           "reviews": 213,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 79,
+          "price": 298.0,
+          "monthly_sales": 800,
+          "rating": 4.7,
+          "reviews": 215,
           "variants": 1
         }
       ]
@@ -114360,7 +115009,7 @@
       ]
     },
     "B0153V3YEY": {
-      "title": "Nupec幼犬狗粮，含维生素E和硒，2公斤装",
+      "title": "Nupec 幼犬狗粮，含维生素E和硒，2公斤装",
       "brand": "Nupec",
       "history": [
         {
@@ -114865,6 +115514,15 @@
           "monthly_sales": 300,
           "rating": 4.8,
           "reviews": 9559,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 47,
+          "price": 328.98,
+          "monthly_sales": 300,
+          "rating": 4.8,
+          "reviews": 9560,
           "variants": 5
         }
       ]
@@ -115848,7 +116506,7 @@
       ]
     },
     "B0DKLT7Y8K": {
-      "title": "Waggys Relax 犬用天然舒缓补充剂，缓解压力与焦虑",
+      "title": "Waggys Relax 天然舒缓补充剂，缓解狗狗压力与焦虑",
       "brand": "WAGGY´S",
       "history": [
         {
@@ -116561,6 +117219,15 @@
           "rating": 4.4,
           "reviews": 268,
           "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 51,
+          "price": 348.9,
+          "monthly_sales": 1000,
+          "rating": 4.5,
+          "reviews": 269,
+          "variants": 1
         }
       ]
     },
@@ -116589,7 +117256,7 @@
       ]
     },
     "B0185OQ6VO": {
-      "title": "宠物干爽训练垫 - 50片",
+      "title": "DRY PET 宠物训练尿垫 50片",
       "brand": "Dry Pet",
       "history": [
         {
@@ -117225,6 +117892,15 @@
         {
           "date": "2026-12-05",
           "rank": 28,
+          "price": 298.0,
+          "monthly_sales": 500,
+          "rating": 4.6,
+          "reviews": 3748,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 33,
           "price": 298.0,
           "monthly_sales": 500,
           "rating": 4.6,
@@ -118434,7 +119110,7 @@
       ]
     },
     "B0DZC33MRF": {
-      "title": "Feandrea 三阶宠物狗楼梯，防滑，57×40×40厘米",
+      "title": "Feandrea 三层狗狗楼梯，防滑，57x40x40厘米",
       "brand": "Feandrea",
       "history": [
         {
@@ -118795,6 +119471,15 @@
           "monthly_sales": 100,
           "rating": 4.5,
           "reviews": 2694,
+          "variants": 7
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 98,
+          "price": 589.99,
+          "monthly_sales": 300,
+          "rating": 4.5,
+          "reviews": 2844,
           "variants": 7
         }
       ]
@@ -119187,7 +119872,7 @@
       ]
     },
     "B0GNTPBGMS": {
-      "title": "Virbac Movoflex 大型犬关节活动性营养补充剂",
+      "title": "Virbac Movoflex 大型犬关节活动补充剂",
       "brand": "Virbac",
       "history": [
         {
@@ -119332,6 +120017,15 @@
           "monthly_sales": 400,
           "rating": 4.6,
           "reviews": 83,
+          "variants": 3
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 46,
+          "price": 544.0,
+          "monthly_sales": 400,
+          "rating": 4.6,
+          "reviews": 86,
           "variants": 3
         }
       ]
@@ -119809,6 +120503,15 @@
           "monthly_sales": 300,
           "rating": 4.6,
           "reviews": 143,
+          "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 90,
+          "price": 429.0,
+          "monthly_sales": 300,
+          "rating": 4.7,
+          "reviews": 153,
           "variants": 4
         }
       ]
@@ -122628,7 +123331,7 @@
       ]
     },
     "B0CPLNZZ2T": {
-      "title": "LUDOS宠物湿巾，猫狗日常使用，含芦荟和维生素E，80片装。",
+      "title": "LUDOS宠物湿巾，犬猫日常使用，含芦荟和维生素E，80片装。",
       "brand": "LUDOS",
       "history": [
         {
@@ -123097,6 +123800,15 @@
           "monthly_sales": 1000,
           "rating": 4.7,
           "reviews": 560,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 63,
+          "price": 39.0,
+          "monthly_sales": 1000,
+          "rating": 4.7,
+          "reviews": 562,
           "variants": 1
         }
       ]
@@ -123957,7 +124669,7 @@
       ]
     },
     "B0D13S3C8V": {
-      "title": "Feandrea 狗床，矫形波浪海绵，106x76x16厘米",
+      "title": "Feandrea 狗床，矫形波纹海绵，106×76×16 厘米",
       "brand": "Feandrea",
       "history": [
         {
@@ -124039,6 +124751,15 @@
           "monthly_sales": 200,
           "rating": 4.6,
           "reviews": 1002,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 95,
+          "price": 999.99,
+          "monthly_sales": 200,
+          "rating": 4.6,
+          "reviews": 1008,
           "variants": 5
         }
       ]
@@ -126921,7 +127642,7 @@
       ]
     },
     "B09NNM7C1P": {
-      "title": "格纹连帽狗狗卫衣，中型犬猫幼犬毛衣，保暖柔软外套（大号）",
+      "title": "格子狗狗连帽卫衣，中型犬猫幼犬毛衣，保暖柔软（大号）",
       "brand": "AZULDIMEN",
       "history": [
         {
@@ -126995,6 +127716,15 @@
           "rating": 4.3,
           "reviews": 1392,
           "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 22,
+          "price": 229.0,
+          "monthly_sales": 600,
+          "rating": 4.3,
+          "reviews": 1395,
+          "variants": 5
         }
       ]
     },
@@ -127038,7 +127768,7 @@
       ]
     },
     "B0GQGLT95T": {
-      "title": "通用2026宠物飞碟玩具，宠物飞盘球，狗狗玩具球，自由变形，耐咬可投掷（蓝色）",
+      "title": "通用款2026宠物飞碟玩具，宠物飞碟球，狗狗玩具球，自由变形耐咬狗球，可抛掷（蓝色）",
       "brand": "Genérico",
       "history": [
         {
@@ -127100,6 +127830,15 @@
           "rank": 22,
           "price": 199.99,
           "monthly_sales": 700,
+          "rating": 5.0,
+          "reviews": 3,
+          "variants": 6
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 34,
+          "price": 199.99,
+          "monthly_sales": 800,
           "rating": 5.0,
           "reviews": 3,
           "variants": 6
@@ -127203,7 +127942,7 @@
       ]
     },
     "B017JILGQM": {
-      "title": "Fancy Pets 狗用洁齿喷雾 125毫升 防牙垢",
+      "title": "Fancy Pets 狗用防牙垢口腔喷雾 125毫升",
       "brand": "Fancy Pets",
       "history": [
         {
@@ -127245,6 +127984,15 @@
         {
           "date": "2026-12-05",
           "rank": 97,
+          "price": 38.93,
+          "monthly_sales": 700,
+          "rating": 4.5,
+          "reviews": 2818,
+          "variants": 1
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 78,
           "price": 38.93,
           "monthly_sales": 700,
           "rating": 4.5,
@@ -127331,6 +128079,15 @@
           "rating": 2.6,
           "reviews": 22,
           "variants": 7
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 64,
+          "price": 279.0,
+          "monthly_sales": 300,
+          "rating": 2.7,
+          "reviews": 23,
+          "variants": 5
         }
       ]
     },
@@ -127380,7 +128137,7 @@
       ]
     },
     "B0H4H14X5D": {
-      "title": "狗狗格纹连帽卫衣，宠物连帽卫衣",
+      "title": "狗狗格子连帽卫衣，宠物连帽卫衣",
       "brand": "BYHANG",
       "history": [
         {
@@ -127417,6 +128174,15 @@
           "monthly_sales": 200,
           "rating": 4.4,
           "reviews": 18,
+          "variants": 5
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 65,
+          "price": 239.0,
+          "monthly_sales": 300,
+          "rating": 4.4,
+          "reviews": 19,
           "variants": 5
         }
       ]
@@ -127517,6 +128283,15 @@
           "rating": 4.3,
           "reviews": 51,
           "variants": 10
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 91,
+          "price": 369.0,
+          "monthly_sales": 50,
+          "rating": 4.4,
+          "reviews": 55,
+          "variants": 9
         }
       ]
     },
@@ -127540,6 +128315,15 @@
           "monthly_sales": 50,
           "rating": 4.1,
           "reviews": 909,
+          "variants": 33
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 86,
+          "price": 180.0,
+          "monthly_sales": 50,
+          "rating": 4.1,
+          "reviews": 915,
           "variants": 33
         }
       ]
@@ -128106,7 +128890,7 @@
       ]
     },
     "B0C2P4V41W": {
-      "title": "狗用飞碟球，幼犬魔法变形抛球玩具，狗狗投掷、训练、玩耍、接球玩具，紫色1件",
+      "title": "狗狗飞碟球，幼犬玩具，神奇可变形，狗狗抛球器，适合投掷、训练、玩耍、接球，紫色-1件",
       "brand": "Muravie",
       "history": [
         {
@@ -128116,6 +128900,15 @@
           "monthly_sales": 200,
           "rating": 3.3,
           "reviews": 102,
+          "variants": 4
+        },
+        {
+          "date": "2026-12-07",
+          "rank": 41,
+          "price": 129.0,
+          "monthly_sales": 200,
+          "rating": 3.2,
+          "reviews": 103,
           "variants": 4
         }
       ]
@@ -128149,16 +128942,196 @@
           "variants": 5
         }
       ]
+    },
+    "B09DGDSKZ1": {
+      "title": "PHOEPET 大型犬反光胸背带，可调节，防爆冲，带提手，2个金属环和3个扣具【易穿脱】（红色底座配蓝绿色织带，S）",
+      "brand": "PHOEPET",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 2,
+          "price": 531.17,
+          "monthly_sales": 0,
+          "rating": 4.7,
+          "reviews": 18292,
+          "variants": 78
+        }
+      ]
+    },
+    "B0DHK2JW6K": {
+      "title": "Fida - 升级版30英尺狗狗伸缩牵引绳，适合体重不超过100磅的中大型犬的耐用遛狗绳，360°防缠绕狗绳，柔软握把",
+      "brand": "Fida",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 7,
+          "price": 720.83,
+          "monthly_sales": 0,
+          "rating": 4.1,
+          "reviews": 1565,
+          "variants": 1
+        }
+      ]
+    },
+    "B0CVVPGXKM": {
+      "title": "Ameritex 防水狗床罩，宠物毯带防滑底，适用于家具、床和沙发",
+      "brand": "Ameritex",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 20,
+          "price": 499.33,
+          "monthly_sales": 0,
+          "rating": 4.5,
+          "reviews": 9242,
+          "variants": 75
+        }
+      ]
+    },
+    "B07NWD6PMX": {
+      "title": "Fancy Pets 橡胶心形狗狗玩具",
+      "brand": "Fancy Pets",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 30,
+          "price": 35.0,
+          "monthly_sales": 0,
+          "rating": 4.4,
+          "reviews": 4635,
+          "variants": 4
+        }
+      ]
+    },
+    "B0C4F2WHVV": {
+      "title": "狗狗麻花针织高领毛衣，保暖舒适的寒冷天气宠物服装，雪花图案，经典针织犬服，适合小中大型犬（蓝色）",
+      "brand": "KOOLTAIL",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 35,
+          "price": 521.42,
+          "monthly_sales": 0,
+          "rating": 4.6,
+          "reviews": 1290,
+          "variants": 11
+        }
+      ]
+    },
+    "B0H6W2HLXJ": {
+      "title": "KOOLTAIL - 狗狗麻花针织高领毛衣，经典寒冷天气毛衣，雪花图案，宠物加厚保暖冬装",
+      "brand": "KOOLTAIL",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 36,
+          "price": 602.81,
+          "monthly_sales": 0,
+          "rating": 4.6,
+          "reviews": 357,
+          "variants": 25
+        }
+      ]
+    },
+    "B0C65FMS8H": {
+      "title": "KYEESE 2件装高领狗狗毛衣，保暖狗狗外套，保暖衣物，大型犬毛衣，大型犬套头毛衣，柔软狗狗卫衣，毛衣",
+      "brand": "kyeese",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 38,
+          "price": 286.98,
+          "monthly_sales": 0,
+          "rating": 4.5,
+          "reviews": 63,
+          "variants": 1
+        }
+      ]
+    },
+    "B0DF4FM585": {
+      "title": "Dogelthy 100%天然脱水猪耳狗零食",
+      "brand": "Dogelthy",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 54,
+          "price": 191.2,
+          "monthly_sales": 200,
+          "rating": 4.5,
+          "reviews": 96,
+          "variants": 6
+        }
+      ]
+    },
+    "B0DKHHBL6S": {
+      "title": "狗狗抓绒保暖马甲，带拉链和双D环，反光冬季外套，适合寒冷天气，小中型犬连帽衣服",
+      "brand": "Mihachi",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 60,
+          "price": 536.29,
+          "monthly_sales": 0,
+          "rating": 4.4,
+          "reviews": 355,
+          "variants": 34
+        }
+      ]
+    },
+    "B0CLT84D57": {
+      "title": "Fancy Pets Rizzo 狗床，带防水垫，加厚耐用易清洁，84×73 厘米，蓝黑色",
+      "brand": "Fancy Pets",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 81,
+          "price": 388.99,
+          "monthly_sales": 200,
+          "rating": 4.6,
+          "reviews": 199,
+          "variants": 9
+        }
+      ]
+    },
+    "B08C9FG8RF": {
+      "title": "KOOLTAIL 宠物狗麻花针织毛衣，高领保暖舒适，雪花图案防寒服，适合小中型大型犬的经典针织衫",
+      "brand": "KOOLTAIL",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 97,
+          "price": 554.85,
+          "monthly_sales": 0,
+          "rating": 4.5,
+          "reviews": 521,
+          "variants": 5
+        }
+      ]
+    },
+    "B0CSTG32DK": {
+      "title": "Fancy Pets 尖刺橡胶狗玩具 CAC",
+      "brand": "Fancy Pets",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "rank": 99,
+          "price": 19.91,
+          "monthly_sales": 400,
+          "rating": 4.3,
+          "reviews": 118,
+          "variants": 2
+        }
+      ]
     }
   },
   "latest": [
     {
       "排名": 1,
       "ASIN编号": "B0153V4AOM",
-      "商品名称": "Nupec 小型犬成犬粮，含Omega-3和6，8公斤装",
+      "商品名称": "Nupec 小型犬成犬粮，含Omega 3和6，8公斤装",
       "品牌": "Nupec",
       "评分": 4.8,
-      "评论数": 15841,
+      "评论数": 15848,
       "价格(墨西哥比索)": 1099.85,
       "月销量": 6000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128175,54 +129148,33 @@
     },
     {
       "排名": 2,
-      "ASIN编号": "B0CYXKNB1Y",
-      "商品名称": "MESVIER 小中大型犬用胸背带含1.5米牵引绳，可调节反光透气狗胸背，防爆冲遛狗旅行训练狗狗配件",
-      "品牌": "MESVIER",
+      "ASIN编号": "B09DGDSKZ1",
+      "商品名称": "PHOEPET 大型犬反光胸背带，可调节，防爆冲，带提手，2个金属环和3个扣具【易穿脱】（红色底座配蓝绿色织带，S）",
+      "品牌": "PHOEPET",
       "评分": 4.7,
-      "评论数": 10100,
-      "价格(墨西哥比索)": 249.0,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-04-13",
-      "在售月数": 32,
-      "变体数量": 52,
-      "卖家": "MESVIER",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CYXKNB1Y",
-      "完整详情": true
-    },
-    {
-      "排名": 3,
-      "ASIN编号": "B09R93SSD5",
-      "商品名称": "普瑞纳Beneful亮泽健康三文鱼成犬狗粮10公斤",
-      "品牌": "PURINA",
-      "评分": 4.8,
-      "评论数": 4339,
-      "价格(墨西哥比索)": 495.2,
-      "月销量": 4000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-01-26",
-      "在售月数": 58,
-      "变体数量": 1,
-      "卖家": "Amazon México",
+      "评论数": 18292,
+      "价格(墨西哥比索)": 531.17,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2022-02-25",
+      "在售月数": 57,
+      "变体数量": 78,
+      "卖家": "Amazon Estados Unidos",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09R93SSD5",
+      "商品链接": "https://www.amazon.com.mx/dp/B09DGDSKZ1",
       "完整详情": true
     },
     {
-      "排名": 4,
+      "排名": 3,
       "ASIN编号": "B00NABTG60",
-      "商品名称": "Amazon Basics - 狗狗拾便袋，带分配器，黑色，600只（40卷），升级防漏，无香型，含牵引绳夹",
+      "商品名称": "Amazon Basics 狗狗拾便袋，带分配器，黑色，600只（40卷），升级防漏，无香型，含牵引绳夹",
       "品牌": "Amazon Basics",
       "评分": 4.9,
-      "评论数": 241552,
-      "价格(墨西哥比索)": 272.0,
+      "评论数": 241674,
+      "价格(墨西哥比索)": 266.03,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2017-09-11",
@@ -128237,33 +129189,33 @@
       "完整详情": true
     },
     {
-      "排名": 5,
-      "ASIN编号": "B07DCJ8B3S",
-      "商品名称": "Ganador Premium 狗干粮 15kg",
-      "品牌": "Ganador",
-      "评分": 4.8,
-      "评论数": 1890,
-      "价格(墨西哥比索)": 842.0,
-      "月销量": 7000,
+      "排名": 4,
+      "ASIN编号": "B0CYXKNB1Y",
+      "商品名称": "MESVIER 中小大型犬用胸背带含1.5米牵引绳，可调节反光透气狗狗胸背，防爆冲胸背带，适用于散步、旅行、训练及狗狗配件",
+      "品牌": "MESVIER",
+      "评分": 4.7,
+      "评论数": 10109,
+      "价格(墨西哥比索)": 249.0,
+      "月销量": 400,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-05-09",
-      "在售月数": 31,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B07DCJ8B3S",
+      "上架时间": "2024-04-13",
+      "在售月数": 32,
+      "变体数量": 52,
+      "卖家": "MESVIER",
+      "卖家类型": "品牌方(中国)",
+      "卖家所在地": "中国",
+      "卖家详细地址": "中国/518104/广东/宝安区/深圳/民主社区蚝三民主丰泽园5、6、7、8、9栋7栋1402/沙井街道",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CYXKNB1Y",
       "完整详情": true
     },
     {
-      "排名": 6,
+      "排名": 5,
       "ASIN编号": "B08JSG74RV",
       "商品名称": "Ganador Premium Superfoods 20kg 中大型成年犬粮",
       "品牌": "Ganador",
       "评分": 4.6,
-      "评论数": 2978,
+      "评论数": 2981,
       "价格(墨西哥比索)": 936.0,
       "月销量": 5000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128279,13 +129231,55 @@
       "完整详情": true
     },
     {
+      "排名": 6,
+      "ASIN编号": "B09R93SSD5",
+      "商品名称": "普瑞纳Beneful健康亮丽三文鱼成犬粮10公斤",
+      "品牌": "PURINA",
+      "评分": 4.8,
+      "评论数": 4344,
+      "价格(墨西哥比索)": 598.0,
+      "月销量": 4000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2022-01-26",
+      "在售月数": 58,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B09R93SSD5",
+      "完整详情": true
+    },
+    {
       "排名": 7,
+      "ASIN编号": "B0DHK2JW6K",
+      "商品名称": "Fida - 升级版30英尺狗狗伸缩牵引绳，适合体重不超过100磅的中大型犬的耐用遛狗绳，360°防缠绕狗绳，柔软握把",
+      "品牌": "Fida",
+      "评分": 4.1,
+      "评论数": 1565,
+      "价格(墨西哥比索)": 720.83,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2024-12-03",
+      "在售月数": 24,
+      "变体数量": 1,
+      "卖家": "Amazon Estados Unidos",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DHK2JW6K",
+      "完整详情": true
+    },
+    {
+      "排名": 8,
       "ASIN编号": "B0153V49XO",
-      "商品名称": "Nupec 小型成犬狗粮，含 Omega 3 和 6，2 kg 装",
+      "商品名称": "Nupec 小型犬成犬狗粮，含Omega 3和6，2公斤装",
       "品牌": "Nupec",
       "评分": 4.8,
-      "评论数": 8615,
-      "价格(墨西哥比索)": 343.0,
+      "评论数": 8619,
+      "价格(墨西哥比索)": 348.98,
       "月销量": 4000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2015-09-01",
@@ -128300,59 +129294,17 @@
       "完整详情": true
     },
     {
-      "排名": 8,
-      "ASIN编号": "B0CXYTC8WM",
-      "商品名称": "Ganador 狗干粮 20kg",
-      "品牌": "Ganador",
-      "评分": 4.7,
-      "评论数": 1886,
-      "价格(墨西哥比索)": 865.0,
-      "月销量": 5000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-03-13",
-      "在售月数": 33,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CXYTC8WM",
-      "完整详情": true
-    },
-    {
       "排名": 9,
-      "ASIN编号": "B0153V7ZTO",
-      "商品名称": "普瑞纳康多乐牛肉鸡肉成犬狗粮 7.5kg",
-      "品牌": "Dog Chow",
-      "评分": 4.8,
-      "评论数": 4239,
-      "价格(墨西哥比索)": 328.45,
-      "月销量": 4000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-11-24",
-      "在售月数": 120,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0153V7ZTO",
-      "完整详情": true
-    },
-    {
-      "排名": 10,
       "ASIN编号": "B01N30FXOM",
-      "商品名称": "Purina Dog Chow 牛肉鸡肉味 成犬迷你/小型犬狗粮 7.5kg",
+      "商品名称": "普瑞纳康多乐牛肉鸡肉成犬小型犬狗粮7.5公斤",
       "品牌": "Dog Chow",
       "评分": 4.8,
-      "评论数": 5032,
+      "评论数": 5039,
       "价格(墨西哥比索)": 328.45,
       "月销量": 6000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2017-01-24",
-      "在售月数": 118,
+      "在售月数": 119,
       "变体数量": 1,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
@@ -128363,12 +129315,33 @@
       "完整详情": true
     },
     {
-      "排名": 11,
-      "ASIN编号": "B01MQFPHMN",
-      "商品名称": "Ganador 优质成犬 20 kg，小型犬，黑色。包装可能有所不同",
+      "排名": 10,
+      "ASIN编号": "B07DCJ8B3S",
+      "商品名称": "Ganador Premium 狗干粮 15kg",
       "品牌": "Ganador",
       "评分": 4.8,
-      "评论数": 2706,
+      "评论数": 1891,
+      "价格(墨西哥比索)": 842.0,
+      "月销量": 7000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2024-05-09",
+      "在售月数": 31,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B07DCJ8B3S",
+      "完整详情": true
+    },
+    {
+      "排名": 11,
+      "ASIN编号": "B01MQFPHMN",
+      "商品名称": "Ganador Premium 成犬 20公斤 小型犬 黑色，包装可能有所不同",
+      "品牌": "Ganador",
+      "评分": 4.8,
+      "评论数": 2708,
       "价格(墨西哥比索)": 1009.0,
       "月销量": 4000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128385,33 +129358,75 @@
     },
     {
       "排名": 12,
-      "ASIN编号": "B0B446PYTL",
-      "商品名称": "狗床，耐用舒适，柔软填充，尺寸和颜色可选（中号，海军蓝/灰色）",
+      "ASIN编号": "B0153V7ZTO",
+      "商品名称": "普瑞纳康多乐牛肉鸡肉成犬狗粮7.5kg",
+      "品牌": "Dog Chow",
+      "评分": 4.8,
+      "评论数": 4243,
+      "价格(墨西哥比索)": 328.45,
+      "月销量": 4000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-11-24",
+      "在售月数": 121,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0153V7ZTO",
+      "完整详情": true
+    },
+    {
+      "排名": 13,
+      "ASIN编号": "B0CXYTC8WM",
+      "商品名称": "Ganador 狗粮 20kg",
+      "品牌": "Ganador",
+      "评分": 4.7,
+      "评论数": 1891,
+      "价格(墨西哥比索)": 865.0,
+      "月销量": 5000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2024-03-13",
+      "在售月数": 33,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CXYTC8WM",
+      "完整详情": true
+    },
+    {
+      "排名": 14,
+      "ASIN编号": "B08TH7LVQK",
+      "商品名称": "狗床，耐用舒适，柔软填充，尺寸和颜色可选（小号，黑/灰）",
       "品牌": "PETS APPAREL HILLS",
       "评分": 4.6,
-      "评论数": 10607,
-      "价格(墨西哥比索)": 399.2,
-      "月销量": 300,
+      "评论数": 10612,
+      "价格(墨西哥比索)": 269.1,
+      "月销量": 400,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-06-14",
-      "在售月数": 54,
-      "变体数量": 41,
+      "上架时间": "2021-01-20",
+      "在售月数": 71,
+      "变体数量": 38,
       "卖家": "I Jacket",
       "卖家类型": "第三方",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0B446PYTL",
+      "商品链接": "https://www.amazon.com.mx/dp/B08TH7LVQK",
       "完整详情": true
     },
     {
-      "排名": 13,
+      "排名": 15,
       "ASIN编号": "B0153V41AU",
       "商品名称": "Nupec 成犬狗粮 含Omega 3和6 - 1包 x 15公斤",
       "品牌": "Nupec",
       "评分": 4.8,
-      "评论数": 8003,
-      "价格(墨西哥比索)": 1779.74,
+      "评论数": 8006,
+      "价格(墨西哥比索)": 1779.52,
       "月销量": 3000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2015-09-01",
@@ -128426,12 +129441,12 @@
       "完整详情": true
     },
     {
-      "排名": 14,
+      "排名": 16,
       "ASIN编号": "B0D43R8KKL",
-      "商品名称": "Fancy Pets MS 犬猫用三文鱼油 250ml - 含DHA和EPA的Omega 3 - 健康皮肤、亮泽毛发、强健免疫系统",
+      "商品名称": "Fancy Pets MS 犬猫用三文鱼油 250ml - 含DHA和EPA的Omega-3 - 健康皮肤、亮泽毛发、强健免疫系统",
       "品牌": "Medical Solutions",
       "评分": 4.6,
-      "评论数": 2316,
+      "评论数": 2330,
       "价格(墨西哥比索)": 149.0,
       "月销量": 2000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128447,54 +129462,33 @@
       "完整详情": true
     },
     {
-      "排名": 15,
-      "ASIN编号": "B09NNM7C1P",
-      "商品名称": "格纹连帽狗狗卫衣，中型犬猫幼犬毛衣，保暖柔软外套（大号）",
-      "品牌": "AZULDIMEN",
-      "评分": 4.3,
-      "评论数": 1392,
-      "价格(墨西哥比索)": 229.0,
-      "月销量": 600,
+      "排名": 17,
+      "ASIN编号": "B07TGKCWWP",
+      "商品名称": "Fancy Pets 狗狗一次性纸尿裤 CH | 超强吸水 | 12片 | 适用于失禁、训练和发情期 | 舒适可调节",
+      "品牌": "Fancy Pets",
+      "评分": 4.5,
+      "评论数": 1254,
+      "价格(墨西哥比索)": 137.61,
+      "月销量": 800,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2021-12-15",
-      "在售月数": 60,
-      "变体数量": 5,
-      "卖家": "Azuldimen",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B09NNM7C1P",
-      "完整详情": true
-    },
-    {
-      "排名": 16,
-      "ASIN编号": "B09Y1R1GWL",
-      "商品名称": "Pedigree 小型犬牛肉菲力味狗用湿粮包，含天然成分、蛋白质和纤维，24包，每包100g",
-      "品牌": "Pedigree",
-      "评分": 4.8,
-      "评论数": 991,
-      "价格(墨西哥比索)": 228.0,
-      "月销量": 3000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-04-15",
-      "在售月数": 56,
-      "变体数量": 1,
+      "上架时间": "2019-06-25",
+      "在售月数": 90,
+      "变体数量": 10,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09Y1R1GWL",
+      "商品链接": "https://www.amazon.com.mx/dp/B07TGKCWWP",
       "完整详情": true
     },
     {
-      "排名": 17,
+      "排名": 18,
       "ASIN编号": "B09R916GQ3",
-      "商品名称": "普瑞纳Beneful原味牛肉成犬全犬种狗粮10kg",
+      "商品名称": "Purina Beneful 原味肉类成犬全犬种狗粮 10kg",
       "品牌": "WeTap",
       "评分": 4.8,
-      "评论数": 2710,
+      "评论数": 2717,
       "价格(墨西哥比索)": 495.2,
       "月销量": 2000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128510,33 +129504,54 @@
       "完整详情": true
     },
     {
-      "排名": 18,
-      "ASIN编号": "B07TGKCWWP",
-      "商品名称": "Fancy Pets 狗用一次性纸尿裤 CH | 超强吸收 | 12片 | 适用于失禁、训练和发情期 | 舒适可调节",
-      "品牌": "Fancy Pets",
-      "评分": 4.5,
-      "评论数": 1254,
-      "价格(墨西哥比索)": 137.61,
-      "月销量": 800,
+      "排名": 19,
+      "ASIN编号": "B09Y1R1GWL",
+      "商品名称": "宝路小型犬牛肉柳味湿粮包，天然食材，含蛋白质与纤维，24包，每包100g",
+      "品牌": "Pedigree",
+      "评分": 4.8,
+      "评论数": 993,
+      "价格(墨西哥比索)": 228.0,
+      "月销量": 3000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2019-06-25",
-      "在售月数": 89,
-      "变体数量": 10,
+      "上架时间": "2022-04-15",
+      "在售月数": 56,
+      "变体数量": 1,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B07TGKCWWP",
+      "商品链接": "https://www.amazon.com.mx/dp/B09Y1R1GWL",
       "完整详情": true
     },
     {
-      "排名": 19,
+      "排名": 20,
+      "ASIN编号": "B0CVVPGXKM",
+      "商品名称": "Ameritex 防水狗床罩，宠物毯带防滑底，适用于家具、床和沙发",
+      "品牌": "Ameritex",
+      "评分": 4.5,
+      "评论数": 9242,
+      "价格(墨西哥比索)": 499.33,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2024-05-01",
+      "在售月数": 31,
+      "变体数量": 75,
+      "卖家": "Amazon Estados Unidos",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CVVPGXKM",
+      "完整详情": true
+    },
+    {
+      "排名": 21,
       "ASIN编号": "B0088LIINY",
-      "商品名称": "Earth Rated - 狗狗拾便袋，8卷共120个，薰衣草香味",
+      "商品名称": "Earth Rated - 狗狗拾便袋，8卷共120个，薰衣草香型",
       "品牌": "Earth Rated",
       "评分": 4.9,
-      "评论数": 215730,
+      "评论数": 215768,
       "价格(墨西哥比索)": 131.0,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128552,93 +129567,30 @@
       "完整详情": true
     },
     {
-      "排名": 20,
-      "ASIN编号": "B0CF63JSS9",
-      "商品名称": "Dogelthy纯三文鱼油 含Omega 3、6、9 犬用",
-      "品牌": "Dogelthy",
-      "评分": 4.7,
-      "评论数": 3218,
-      "价格(墨西哥比索)": 579.0,
-      "月销量": 1000,
+      "排名": 22,
+      "ASIN编号": "B09NNM7C1P",
+      "商品名称": "格子狗狗连帽卫衣，中型犬猫幼犬毛衣，保暖柔软（大号）",
+      "品牌": "AZULDIMEN",
+      "评分": 4.3,
+      "评论数": 1395,
+      "价格(墨西哥比索)": 229.0,
+      "月销量": 600,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2023-08-09",
-      "在售月数": 40,
-      "变体数量": 3,
-      "卖家": "Dogelthy",
+      "上架时间": "2021-12-15",
+      "在售月数": 60,
+      "变体数量": 5,
+      "卖家": "Azuldimen",
       "卖家类型": "品牌方",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CF63JSS9",
-      "完整详情": true
-    },
-    {
-      "排名": 21,
-      "ASIN编号": "B07XZHXZW4",
-      "商品名称": "HI MULTI PRO 成犬优质狗粮 25kg 含益生菌和高生物价蛋白",
-      "品牌": "HI MULTI PRO",
-      "评分": 4.6,
-      "评论数": 6649,
-      "价格(墨西哥比索)": 1154.0,
-      "月销量": 2000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2015-10-07",
-      "在售月数": 134,
-      "变体数量": 3,
-      "卖家": "ALBAPESA",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B07XZHXZW4",
-      "完整详情": true
-    },
-    {
-      "排名": 22,
-      "ASIN编号": "B0GQGLT95T",
-      "商品名称": "通用2026宠物飞碟玩具，宠物飞盘球，狗狗玩具球，自由变形，耐咬可投掷（蓝色）",
-      "品牌": "Genérico",
-      "评分": 5.0,
-      "评论数": 3,
-      "价格(墨西哥比索)": 199.99,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2026-02-27",
-      "在售月数": 9,
-      "变体数量": 6,
-      "卖家": "Winfella",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "",
-      "商品链接": "https://www.amazon.com.mx/dp/B0GQGLT95T",
+      "商品链接": "https://www.amazon.com.mx/dp/B09NNM7C1P",
       "完整详情": true
     },
     {
       "排名": 23,
-      "ASIN编号": "B0CF4BLG83",
-      "商品名称": "Dogelthy Mobility 犬用软骨保护粉状补充剂",
-      "品牌": "Dogelthy",
-      "评分": 4.6,
-      "评论数": 2174,
-      "价格(墨西哥比索)": 1047.0,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2023-08-09",
-      "在售月数": 40,
-      "变体数量": 4,
-      "卖家": "Dogelthy",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CF4BLG83",
-      "完整详情": true
-    },
-    {
-      "排名": 24,
       "ASIN编号": "B0153V43UI",
-      "商品名称": "Nupec 成犬狗粮，含Omega 3和6，5公斤装",
+      "商品名称": "Nupec 成年犬狗粮，含Omega 3和6，5公斤装",
       "品牌": "Nupec",
       "评分": 4.8,
       "评论数": 4081,
@@ -128657,12 +129609,33 @@
       "完整详情": true
     },
     {
+      "排名": 24,
+      "ASIN编号": "B0CF63JSS9",
+      "商品名称": "Dogelthy纯三文鱼油 含Omega 3、6、9 犬用",
+      "品牌": "Dogelthy",
+      "评分": 4.7,
+      "评论数": 3224,
+      "价格(墨西哥比索)": 579.0,
+      "月销量": 1000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2023-08-09",
+      "在售月数": 40,
+      "变体数量": 3,
+      "卖家": "Dogelthy",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/45019/哈利斯科/萨波潘/五月五日街延伸段 #15 内6 圣胡安德奥科坦社区",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CF63JSS9",
+      "完整详情": true
+    },
+    {
       "排名": 25,
       "ASIN编号": "B01N0AG6OF",
-      "商品名称": "Ganador Premium 幼犬粮 20 公斤，适用中型和大型犬。包装可能有所不同",
+      "商品名称": "Ganador Premium 幼犬粮 20 kg，适用中型和大型犬。包装可能有所不同",
       "品牌": "Ganador",
       "评分": 4.7,
-      "评论数": 4878,
+      "评论数": 4879,
       "价格(墨西哥比索)": 1075.0,
       "月销量": 3000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128679,81 +129652,18 @@
     },
     {
       "排名": 26,
-      "ASIN编号": "B003CL6Q84",
-      "商品名称": "希尔思科学配方小型及迷你成犬犬粮 7kg",
-      "品牌": "Hill's Science Diet",
-      "评分": 4.8,
-      "评论数": 10870,
-      "价格(墨西哥比索)": 1304.27,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2013-07-08",
-      "在售月数": 161,
-      "变体数量": 2,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B003CL6Q84",
-      "完整详情": true
-    },
-    {
-      "排名": 27,
-      "ASIN编号": "B0F494MVYC",
-      "商品名称": "Ganador Premium 三文鱼犬用干粮 20kg",
-      "品牌": "Ganador",
-      "评分": 4.8,
-      "评论数": 268,
-      "价格(墨西哥比索)": 1024.63,
-      "月销量": 900,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-04-09",
-      "在售月数": 20,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0F494MVYC",
-      "完整详情": true
-    },
-    {
-      "排名": 28,
-      "ASIN编号": "B0185OQ6VO",
-      "商品名称": "宠物干爽训练垫 - 50片",
-      "品牌": "Dry Pet",
-      "评分": 4.6,
-      "评论数": 3748,
-      "价格(墨西哥比索)": 298.0,
-      "月销量": 500,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-02-29",
-      "在售月数": 129,
-      "变体数量": 5,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0185OQ6VO",
-      "完整详情": true
-    },
-    {
-      "排名": 29,
       "ASIN编号": "B01FVRF920",
-      "商品名称": "Barkys 80136100614 肉干棒 肉条 1公斤，1件，小号",
+      "商品名称": "Barkys 80136100614 肉干条 1公斤，1件，小号",
       "品牌": "BARKYS",
       "评分": 4.8,
-      "评论数": 1610,
-      "价格(墨西哥比索)": 211.99,
+      "评论数": 1613,
+      "价格(墨西哥比索)": 204.28,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2016-05-19",
       "在售月数": 127,
       "变体数量": 1,
-      "卖家": "ZENTO26",
+      "卖家": "Daltony Group",
       "卖家类型": "第三方",
       "卖家所在地": "",
       "卖家详细地址": "",
@@ -128762,91 +129672,49 @@
       "完整详情": true
     },
     {
-      "排名": 30,
-      "ASIN编号": "B0H4H14X5D",
-      "商品名称": "狗狗格纹连帽卫衣，宠物连帽卫衣",
-      "品牌": "BYHANG",
-      "评分": 4.4,
-      "评论数": 18,
-      "价格(墨西哥比索)": 239.0,
-      "月销量": 200,
+      "排名": 27,
+      "ASIN编号": "B0CF4BLG83",
+      "商品名称": "Dogelthy Mobility 犬用软骨保护粉补充剂",
+      "品牌": "Dogelthy",
+      "评分": 4.6,
+      "评论数": 2175,
+      "价格(墨西哥比索)": 1047.0,
+      "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2026-06-08",
-      "在售月数": 6,
-      "变体数量": 5,
-      "卖家": "BYHANG-MX",
-      "卖家类型": "品牌方(中国香港)",
-      "卖家所在地": "中国香港",
-      "卖家详细地址": "中国香港/999077/香港/九龙/凯旋工商中心二期9楼G49室/红磡民裕街53-57号",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0H4H14X5D",
-      "完整详情": true
-    },
-    {
-      "排名": 31,
-      "ASIN编号": "B075N8M4BQ",
-      "商品名称": "西莎 狗粮湿粮包 菲力牛排风味 24包 每包75克",
-      "品牌": "Cesar",
-      "评分": 4.7,
-      "评论数": 846,
-      "价格(墨西哥比索)": 287.0,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-09-11",
-      "在售月数": 111,
+      "上架时间": "2023-08-09",
+      "在售月数": 40,
       "变体数量": 4,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B075N8M4BQ",
+      "卖家": "Dogelthy",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/45019/哈利斯科/萨波潘/普罗隆加西翁5德马约街#15内6圣胡安·德奥科坦社区",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CF4BLG83",
       "完整详情": true
     },
     {
-      "排名": 32,
-      "ASIN编号": "B016C6EJ4S",
-      "商品名称": "Amazon Basics 狗狗和幼犬吸水尿垫，5层防漏设计，速干，训练用，71 x 86 厘米（超大号），40片装，蓝白配色",
-      "品牌": "Amazon Basics",
-      "评分": 4.5,
-      "评论数": 216234,
-      "价格(墨西哥比索)": 654.9,
-      "月销量": 800,
+      "排名": 28,
+      "ASIN编号": "B07XZHXZW4",
+      "商品名称": "HI MULTI PRO 成犬优质粮 25kg，含益生菌和高生物价值蛋白",
+      "品牌": "HI MULTI PRO",
+      "评分": 4.6,
+      "评论数": 6650,
+      "价格(墨西哥比索)": 1154.0,
+      "月销量": 2000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-01-11",
-      "在售月数": 23,
-      "变体数量": 6,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B016C6EJ4S",
-      "完整详情": true
-    },
-    {
-      "排名": 33,
-      "ASIN编号": "B01FUDI7OC",
-      "商品名称": "Nupec 狗粮，体重控制，适用于超重或肥胖犬的营养配方，15公斤装。",
-      "品牌": "Nupec",
-      "评分": 4.8,
-      "评论数": 3966,
-      "价格(墨西哥比索)": 2094.12,
-      "月销量": 800,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-05-18",
-      "在售月数": 127,
+      "上架时间": "2015-10-07",
+      "在售月数": 134,
       "变体数量": 3,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B01FUDI7OC",
+      "卖家": "ALBAPESA",
+      "卖家类型": "第三方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/36900/瓜纳华托/彭哈莫/63公里 伊拉普阿托-拉皮耶达德公路",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B07XZHXZW4",
       "完整详情": true
     },
     {
-      "排名": 34,
+      "排名": 29,
       "ASIN编号": "B07PSK15Y2",
       "商品名称": "Nupec 小型老年犬干粮 - 1 x 8 kg",
       "品牌": "Nupec",
@@ -128867,12 +129735,243 @@
       "完整详情": true
     },
     {
+      "排名": 30,
+      "ASIN编号": "B07NWD6PMX",
+      "商品名称": "Fancy Pets 橡胶心形狗狗玩具",
+      "品牌": "Fancy Pets",
+      "评分": 4.4,
+      "评论数": 4635,
+      "价格(墨西哥比索)": 35.0,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2019-02-18",
+      "在售月数": 94,
+      "变体数量": 4,
+      "卖家": "",
+      "卖家类型": "",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "",
+      "商品链接": "https://www.amazon.com.mx/dp/B07NWD6PMX",
+      "完整详情": true
+    },
+    {
+      "排名": 31,
+      "ASIN编号": "B01FUDI7OC",
+      "商品名称": "Nupec 体重控制犬粮，适用于超重或肥胖犬，15公斤装",
+      "品牌": "Nupec",
+      "评分": 4.8,
+      "评论数": 3967,
+      "价格(墨西哥比索)": 2094.1,
+      "月销量": 900,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-05-18",
+      "在售月数": 127,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B01FUDI7OC",
+      "完整详情": true
+    },
+    {
+      "排名": 32,
+      "ASIN编号": "B003CL6Q84",
+      "商品名称": "希尔思科学饮食 小型及迷你犬成犬粮 7kg",
+      "品牌": "Hill's Science Diet",
+      "评分": 4.8,
+      "评论数": 10874,
+      "价格(墨西哥比索)": 1304.27,
+      "月销量": 1000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2013-07-08",
+      "在售月数": 161,
+      "变体数量": 2,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B003CL6Q84",
+      "完整详情": true
+    },
+    {
+      "排名": 33,
+      "ASIN编号": "B0185OQ6VO",
+      "商品名称": "DRY PET 宠物训练尿垫 50片",
+      "品牌": "Dry Pet",
+      "评分": 4.6,
+      "评论数": 3748,
+      "价格(墨西哥比索)": 298.0,
+      "月销量": 500,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-02-29",
+      "在售月数": 129,
+      "变体数量": 5,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0185OQ6VO",
+      "完整详情": true
+    },
+    {
+      "排名": 34,
+      "ASIN编号": "B0GQGLT95T",
+      "商品名称": "通用款2026宠物飞碟玩具，宠物飞碟球，狗狗玩具球，自由变形耐咬狗球，可抛掷（蓝色）",
+      "品牌": "Genérico",
+      "评分": 5.0,
+      "评论数": 3,
+      "价格(墨西哥比索)": 199.99,
+      "月销量": 800,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2026-02-27",
+      "在售月数": 9,
+      "变体数量": 6,
+      "卖家": "Winfella",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "",
+      "商品链接": "https://www.amazon.com.mx/dp/B0GQGLT95T",
+      "完整详情": true
+    },
+    {
       "排名": 35,
+      "ASIN编号": "B0C4F2WHVV",
+      "商品名称": "狗狗麻花针织高领毛衣，保暖舒适的寒冷天气宠物服装，雪花图案，经典针织犬服，适合小中大型犬（蓝色）",
+      "品牌": "KOOLTAIL",
+      "评分": 4.6,
+      "评论数": 1290,
+      "价格(墨西哥比索)": 521.42,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2023-07-16",
+      "在售月数": 41,
+      "变体数量": 11,
+      "卖家": "Amazon Estados Unidos",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0C4F2WHVV",
+      "完整详情": true
+    },
+    {
+      "排名": 36,
+      "ASIN编号": "B0H6W2HLXJ",
+      "商品名称": "KOOLTAIL - 狗狗麻花针织高领毛衣，经典寒冷天气毛衣，雪花图案，宠物加厚保暖冬装",
+      "品牌": "KOOLTAIL",
+      "评分": 4.6,
+      "评论数": 357,
+      "价格(墨西哥比索)": 602.81,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2026-08-14",
+      "在售月数": 4,
+      "变体数量": 25,
+      "卖家": "Amazon Estados Unidos",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0H6W2HLXJ",
+      "完整详情": true
+    },
+    {
+      "排名": 37,
+      "ASIN编号": "B016C6EJ4S",
+      "商品名称": "Amazon Basics 狗狗和幼犬吸水垫，5层防漏设计，速干，训练用，71 x 86 厘米（超大号），40片装，蓝白",
+      "品牌": "Amazon Basics",
+      "评分": 4.5,
+      "评论数": 216241,
+      "价格(墨西哥比索)": 654.9,
+      "月销量": 600,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-01-11",
+      "在售月数": 23,
+      "变体数量": 6,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B016C6EJ4S",
+      "完整详情": true
+    },
+    {
+      "排名": 38,
+      "ASIN编号": "B0C65FMS8H",
+      "商品名称": "KYEESE 2件装高领狗狗毛衣，保暖狗狗外套，保暖衣物，大型犬毛衣，大型犬套头毛衣，柔软狗狗卫衣，毛衣",
+      "品牌": "kyeese",
+      "评分": 4.5,
+      "评论数": 63,
+      "价格(墨西哥比索)": 286.98,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2024-09-13",
+      "在售月数": 27,
+      "变体数量": 1,
+      "卖家": "",
+      "卖家类型": "",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "",
+      "商品链接": "https://www.amazon.com.mx/dp/B0C65FMS8H",
+      "完整详情": true
+    },
+    {
+      "排名": 39,
+      "ASIN编号": "B0F494MVYC",
+      "商品名称": "Ganador Premium 三文鱼犬用干粮 20kg",
+      "品牌": "Ganador",
+      "评分": 4.8,
+      "评论数": 269,
+      "价格(墨西哥比索)": 1017.0,
+      "月销量": 900,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-04-09",
+      "在售月数": 20,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0F494MVYC",
+      "完整详情": true
+    },
+    {
+      "排名": 40,
+      "ASIN编号": "B075NBKBBR",
+      "商品名称": "Cesar - 成犬湿粮，牛肉汁风味，24包，每包75克",
+      "品牌": "Cesar",
+      "评分": 4.7,
+      "评论数": 850,
+      "价格(墨西哥比索)": 239.3,
+      "月销量": 500,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-09-11",
+      "在售月数": 111,
+      "变体数量": 4,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B075NBKBBR",
+      "完整详情": true
+    },
+    {
+      "排名": 41,
       "ASIN编号": "B0C2P4V41W",
-      "商品名称": "狗用飞碟球，幼犬魔法变形抛球玩具，狗狗投掷、训练、玩耍、接球玩具，紫色1件",
+      "商品名称": "狗狗飞碟球，幼犬玩具，神奇可变形，狗狗抛球器，适合投掷、训练、玩耍、接球，紫色-1件",
       "品牌": "Muravie",
-      "评分": 3.3,
-      "评论数": 102,
+      "评分": 3.2,
+      "评论数": 103,
       "价格(墨西哥比索)": 129.0,
       "月销量": 200,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128880,20 +129979,62 @@
       "在售月数": null,
       "变体数量": 4,
       "卖家": "Poeck",
-      "卖家类型": "第三方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/362010/福建省/泉州市 洛江区/办公楼16楼1689室/万安街道万盛社区安平路4号",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
       "配送方式": "",
       "商品链接": "https://www.amazon.com.mx/dp/B0C2P4V41W",
       "完整详情": true
     },
     {
-      "排名": 36,
+      "排名": 42,
+      "ASIN编号": "B01FUDI7F6",
+      "商品名称": "Nupec 老年犬狗粮 15公斤装",
+      "品牌": "Nupec",
+      "评分": 4.8,
+      "评论数": 5241,
+      "价格(墨西哥比索)": 1995.76,
+      "月销量": 1000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-05-18",
+      "在售月数": 127,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B01FUDI7F6",
+      "完整详情": true
+    },
+    {
+      "排名": 43,
+      "ASIN编号": "B071HPBSHV",
+      "商品名称": "Amazon Basics 公狗纸尿裤，30片装，小号，超强吸水一次性包裹，贴合稳固，防漏舒适",
+      "品牌": "Amazon Basics",
+      "评分": 4.5,
+      "评论数": 32195,
+      "价格(墨西哥比索)": 400.53,
+      "月销量": 700,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-10-23",
+      "在售月数": 110,
+      "变体数量": 4,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B071HPBSHV",
+      "完整详情": true
+    },
+    {
+      "排名": 44,
       "ASIN编号": "B0CK32S653",
-      "商品名称": "Waggys 天然无谷三文鱼狗零食块",
+      "商品名称": "Waggys 三文鱼粒天然无谷物狗零食",
       "品牌": "WAGGY´S",
       "评分": 4.6,
-      "评论数": 764,
+      "评论数": 768,
       "价格(墨西哥比索)": 189.0,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128901,20 +130042,62 @@
       "在售月数": 38,
       "变体数量": 2,
       "卖家": "Waggy´s!",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/44520/哈利斯科/瓜达拉哈拉/拉萨罗·卡德纳斯 3454",
       "配送方式": "FBA",
       "商品链接": "https://www.amazon.com.mx/dp/B0CK32S653",
       "完整详情": true
     },
     {
-      "排名": 37,
+      "排名": 45,
+      "ASIN编号": "B0F96F3XWF",
+      "商品名称": "King Dog & Cat 宠物训练尿垫 Clean Pet，40片，60×60厘米，6层超强吸水卫生狗垫",
+      "品牌": "King Dog & Cat",
+      "评分": 4.4,
+      "评论数": 14,
+      "价格(墨西哥比索)": 295.0,
+      "月销量": 500,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": 1,
+      "卖家": "Zeitex",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0F96F3XWF",
+      "完整详情": true
+    },
+    {
+      "排名": 46,
+      "ASIN编号": "B0GNTPBGMS",
+      "商品名称": "Virbac Movoflex 大型犬关节活动补充剂",
+      "品牌": "Virbac",
+      "评分": 4.6,
+      "评论数": 86,
+      "价格(墨西哥比索)": 544.0,
+      "月销量": 400,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2026-02-17",
+      "在售月数": 10,
+      "变体数量": 3,
+      "卖家": "Virbac",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/45010/哈利斯科/萨波潘/瓜达拉哈拉科技园/英格兰大道 5070",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0GNTPBGMS",
+      "完整详情": true
+    },
+    {
+      "排名": 47,
       "ASIN编号": "B0153V3YEY",
-      "商品名称": "Nupec幼犬狗粮，含维生素E和硒，2公斤装",
+      "商品名称": "Nupec 幼犬狗粮，含维生素E和硒，2公斤装",
       "品牌": "Nupec",
       "评分": 4.8,
-      "评论数": 9559,
+      "评论数": 9560,
       "价格(墨西哥比索)": 328.98,
       "月销量": 300,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -128930,114 +130113,9 @@
       "完整详情": true
     },
     {
-      "排名": 38,
-      "ASIN编号": "B008OV91VQ",
-      "商品名称": "希尔思科学饮食狗零食鸡肉味200克",
-      "品牌": "Hill's",
-      "评分": 4.7,
-      "评论数": 2203,
-      "价格(墨西哥比索)": 180.0,
-      "月销量": 600,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2014-09-12",
-      "在售月数": 147,
-      "变体数量": 4,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B008OV91VQ",
-      "完整详情": true
-    },
-    {
-      "排名": 39,
-      "ASIN编号": "B01FUDI7F6",
-      "商品名称": "Nupec 老年犬狗粮，15公斤装",
-      "品牌": "Nupec",
-      "评分": 4.8,
-      "评论数": 5239,
-      "价格(墨西哥比索)": 1995.78,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-05-18",
-      "在售月数": 127,
-      "变体数量": 3,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B01FUDI7F6",
-      "完整详情": true
-    },
-    {
-      "排名": 40,
-      "ASIN编号": "B071HPBSHV",
-      "商品名称": "Amazon Basics 公狗纸尿裤，30片装，小号，超强吸水一次性包裹，安全贴合，防漏舒适",
-      "品牌": "Amazon Basics",
-      "评分": 4.5,
-      "评论数": 32191,
-      "价格(墨西哥比索)": 567.39,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-10-23",
-      "在售月数": 110,
-      "变体数量": 4,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B071HPBSHV",
-      "完整详情": true
-    },
-    {
-      "排名": 41,
-      "ASIN编号": "B0GNTPBGMS",
-      "商品名称": "Virbac Movoflex 大型犬关节活动性营养补充剂",
-      "品牌": "Virbac",
-      "评分": 4.6,
-      "评论数": 83,
-      "价格(墨西哥比索)": 539.0,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2026-02-17",
-      "在售月数": 10,
-      "变体数量": 3,
-      "卖家": "Virbac",
-      "卖家类型": "品牌方(墨西哥)",
-      "卖家所在地": "墨西哥",
-      "卖家详细地址": "墨西哥/45010/哈利斯科/萨波潘/瓜达拉哈拉科技园/英格兰大道 5070",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0GNTPBGMS",
-      "完整详情": true
-    },
-    {
-      "排名": 42,
-      "ASIN编号": "B0H8NZT7Z8",
-      "商品名称": "狗狗圣诞针织毛衣（红色，XXL）",
-      "品牌": "suanzi",
-      "评分": 2.6,
-      "评论数": 22,
-      "价格(墨西哥比索)": 279.0,
-      "月销量": 200,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2026-07-13",
-      "在售月数": 5,
-      "变体数量": 7,
-      "卖家": "SUANZI-MX",
-      "卖家类型": "品牌方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/516086/广东省/惠州/雅晟轩1栋7层03号房（仅限办公）/大亚湾澳头中兴五路152号",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0H8NZT7Z8",
-      "完整详情": true
-    },
-    {
-      "排名": 43,
+      "排名": 48,
       "ASIN编号": "B00NLMJ6F4",
-      "商品名称": "维克 Virbac Nutri-Plus Gel 营养补充剂 120g 犬猫通用",
+      "商品名称": "维巴克 Nutri-Plus 凝胶营养补充剂 120克 犬猫适用",
       "品牌": "Virbac",
       "评分": 4.9,
       "评论数": 401,
@@ -129056,117 +130134,33 @@
       "完整详情": true
     },
     {
-      "排名": 44,
-      "ASIN编号": "B0DKLT7Y8K",
-      "商品名称": "Waggys Relax 犬用天然舒缓补充剂，缓解压力与焦虑",
-      "品牌": "WAGGY´S",
-      "评分": 4.4,
-      "评论数": 268,
-      "价格(墨西哥比索)": 348.9,
-      "月销量": 1000,
+      "排名": 49,
+      "ASIN编号": "B008OV91VQ",
+      "商品名称": "希尔思科学配方狗零食鸡肉味200克",
+      "品牌": "Hill's",
+      "评分": 4.7,
+      "评论数": 2205,
+      "价格(墨西哥比索)": 180.0,
+      "月销量": 600,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-10-23",
-      "在售月数": 25,
-      "变体数量": 1,
-      "卖家": "Waggy´s!",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DKLT7Y8K",
-      "完整详情": true
-    },
-    {
-      "排名": 45,
-      "ASIN编号": "B07NSD6XW3",
-      "商品名称": "Nupec 小型老年犬干粮，2公斤，1包",
-      "品牌": "Nupec",
-      "评分": 4.9,
-      "评论数": 2315,
-      "价格(墨西哥比索)": 457.98,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2019-03-18",
-      "在售月数": 93,
-      "变体数量": 1,
+      "上架时间": "2014-09-12",
+      "在售月数": 147,
+      "变体数量": 4,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B07NSD6XW3",
+      "商品链接": "https://www.amazon.com.mx/dp/B008OV91VQ",
       "完整详情": true
     },
     {
-      "排名": 46,
-      "ASIN编号": "B088BH2WLC",
-      "商品名称": "FEANDREA 狗床，毛绒垫，直径60厘米，灰色",
-      "品牌": "Feandrea",
-      "评分": 4.3,
-      "评论数": 6006,
-      "价格(墨西哥比索)": 349.99,
-      "月销量": 300,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2020-07-22",
-      "在售月数": 77,
-      "变体数量": 12,
-      "卖家": "COWIT MX",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B088BH2WLC",
-      "完整详情": true
-    },
-    {
-      "排名": 47,
-      "ASIN编号": "B0F96F3XWF",
-      "商品名称": "King Dog & Cat 狗狗训练尿垫 Clean Pet，40片装，60×60厘米，6层超强吸水，卫生呵护",
-      "品牌": "King Dog & Cat",
-      "评分": 4.4,
-      "评论数": 14,
-      "价格(墨西哥比索)": 295.0,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 1,
-      "卖家": "Zeitex",
-      "卖家类型": "第三方(墨西哥)",
-      "卖家所在地": "墨西哥",
-      "卖家详细地址": "墨西哥/52764/墨西哥/维斯基卢坎·德戈亚多/赫苏斯·德尔蒙特大道39号 2B层 赫苏斯·德尔蒙特",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0F96F3XWF",
-      "完整详情": true
-    },
-    {
-      "排名": 48,
-      "ASIN编号": "B0855ND74T",
-      "商品名称": "PetLovers 600张衣物粘毛器套装 - 超粘粘毛滚筒，宠物毛发去除滚筒 - 6件装",
-      "品牌": "PetLovers",
-      "评分": 4.7,
-      "评论数": 37431,
-      "价格(墨西哥比索)": 479.0,
-      "月销量": 500,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 6,
-      "卖家": "PetLovers MX",
-      "卖家类型": "品牌方(美国)",
-      "卖家所在地": "美国",
-      "卖家详细地址": "美国/33702/佛罗里达州/圣彼得堡/7901 第四街北 300室",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0855ND74T",
-      "完整详情": true
-    },
-    {
-      "排名": 49,
+      "排名": 50,
       "ASIN编号": "B0GWHHR2P1",
-      "商品名称": "战术狗项圈，犬用训练，粉色，L码",
+      "商品名称": "战术犬用训练项圈，粉色，L码",
       "品牌": "DAQI",
       "评分": 4.7,
-      "评论数": 1073,
+      "评论数": 1075,
       "价格(墨西哥比索)": 188.0,
       "月销量": 200,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129182,54 +130176,138 @@
       "完整详情": true
     },
     {
-      "排名": 50,
-      "ASIN编号": "B0BBSK2RSM",
-      "商品名称": "宝路高蛋白成犬粮，24包，猪牛肉味，每包85克，含蛋白质、抗氧化剂和维生素E",
-      "品牌": "Pedigree",
-      "评分": 4.8,
-      "评论数": 644,
-      "价格(墨西哥比索)": 212.78,
-      "月销量": 800,
+      "排名": 51,
+      "ASIN编号": "B0DKLT7Y8K",
+      "商品名称": "Waggys Relax 天然舒缓补充剂，缓解狗狗压力与焦虑",
+      "品牌": "WAGGY´S",
+      "评分": 4.5,
+      "评论数": 269,
+      "价格(墨西哥比索)": 348.9,
+      "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-08-24",
-      "在售月数": 51,
+      "上架时间": "2024-10-23",
+      "在售月数": 25,
+      "变体数量": 1,
+      "卖家": "Waggy´s!",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/44520/哈利斯科/瓜达拉哈拉/拉萨罗·卡德纳斯 3454",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DKLT7Y8K",
+      "完整详情": true
+    },
+    {
+      "排名": 52,
+      "ASIN编号": "B0855ND74T",
+      "商品名称": "PetLovers 600张衣物粘毛纸套装 - 超粘粘毛滚筒，宠物毛发去除滚筒 - 6件装",
+      "品牌": "PetLovers",
+      "评分": 4.7,
+      "评论数": 37448,
+      "价格(墨西哥比索)": 479.0,
+      "月销量": 500,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": 6,
+      "卖家": "PetLovers MX",
+      "卖家类型": "品牌方(美国)",
+      "卖家所在地": "美国",
+      "卖家详细地址": "美国/33702/佛罗里达州/圣彼得堡/7901 北第四街 300室",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0855ND74T",
+      "完整详情": true
+    },
+    {
+      "排名": 53,
+      "ASIN编号": "B003CLAJ1E",
+      "商品名称": "希尔思科学饮食小型迷你颗粒老年犬鸡肉味狗粮2kg",
+      "品牌": "Hill's Science Diet",
+      "评分": 4.8,
+      "评论数": 3352,
+      "价格(墨西哥比索)": 505.68,
+      "月销量": 900,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-12-05",
+      "在售月数": 108,
       "变体数量": 1,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0BBSK2RSM",
+      "商品链接": "https://www.amazon.com.mx/dp/B003CLAJ1E",
       "完整详情": true
     },
     {
-      "排名": 51,
-      "ASIN编号": "B0DF4M5KD8",
-      "商品名称": "Dogelthy 100%天然脱水牛气管狗零食",
+      "排名": 54,
+      "ASIN编号": "B0DF4FM585",
+      "商品名称": "Dogelthy 100%天然脱水猪耳狗零食",
       "品牌": "Dogelthy",
-      "评分": 4.8,
-      "评论数": 67,
-      "价格(墨西哥比索)": 239.0,
+      "评分": 4.5,
+      "评论数": 96,
+      "价格(墨西哥比索)": 191.2,
       "月销量": 200,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2024-08-23",
-      "在售月数": 27,
+      "在售月数": 28,
       "变体数量": 6,
       "卖家": "Dogelthy",
-      "卖家类型": "品牌方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/45019/哈利斯科/萨波潘/五月五日延伸街15号内6室，圣胡安·德·奥科坦社区",
       "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DF4M5KD8",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DF4FM585",
       "完整详情": true
     },
     {
-      "排名": 52,
+      "排名": 55,
+      "ASIN编号": "B0FSYB4CW1",
+      "商品名称": "2件装狗狗可调节耳罩，黑色，护耳头套，静音舒缓设计，适用于洗澡清洁",
+      "品牌": "OSALOLO",
+      "评分": 4.0,
+      "评论数": 76,
+      "价格(墨西哥比索)": 199.0,
+      "月销量": 100,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-09-27",
+      "在售月数": 14,
+      "变体数量": 3,
+      "卖家": "Bestway-to-go",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0FSYB4CW1",
+      "完整详情": true
+    },
+    {
+      "排名": 56,
+      "ASIN编号": "B0CN7CRSLH",
+      "商品名称": "Raganet 宠物垫，汽车座椅及沙发罩，适用于猫狗，可用于后排座椅、后备箱或沙发，尺寸：137*147*40cm，防水（全黑色）",
+      "品牌": "Raganet",
+      "评分": 4.2,
+      "评论数": 1837,
+      "价格(墨西哥比索)": 198.0,
+      "月销量": 700,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": 2,
+      "卖家": "Raga Basics",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CN7CRSLH",
+      "完整详情": true
+    },
+    {
+      "排名": 57,
       "ASIN编号": "B07L9JHXJR",
-      "商品名称": "荒野盛宴太平洋溪流狗粮",
+      "商品名称": "荒野盛宴太平洋沿岸狗粮",
       "品牌": "Taste Of The Wild",
-      "评分": 4.7,
-      "评论数": 6709,
+      "评分": 4.6,
+      "评论数": 6711,
       "价格(墨西哥比索)": 1599.0,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129245,13 +130323,34 @@
       "完整详情": true
     },
     {
-      "排名": 53,
+      "排名": 58,
+      "ASIN编号": "B075NLFVGS",
+      "商品名称": "西莎 成犬湿粮包 羊肉蔬菜味 75g×24包",
+      "品牌": "Cesar",
+      "评分": 4.8,
+      "评论数": 364,
+      "价格(墨西哥比索)": 239.3,
+      "月销量": 500,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-09-11",
+      "在售月数": 111,
+      "变体数量": 2,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B075NLFVGS",
+      "完整详情": true
+    },
+    {
+      "排名": 59,
       "ASIN编号": "B0BQTFBXHP",
-      "商品名称": "希尔思Science Diet 7+ 小型犬小颗粒狗粮 6.8kg",
+      "商品名称": "希尔思科学配方7岁以上小颗粒犬粮6.8kg",
       "品牌": "Hill's Science Diet",
       "评分": 4.7,
-      "评论数": 507,
-      "价格(墨西哥比索)": 1363.21,
+      "评论数": 509,
+      "价格(墨西哥比索)": 1353.06,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2022-12-22",
@@ -129266,54 +130365,75 @@
       "完整详情": true
     },
     {
-      "排名": 54,
-      "ASIN编号": "B09232RF2N",
-      "商品名称": "Perfect Sense 老年犬粮 3 kg | 含氨基葡萄糖和软骨素的天然犬粮颗粒 | 适合老年犬 | 小型犬",
-      "品牌": "Perfect Sense",
-      "评分": 4.7,
-      "评论数": 734,
-      "价格(墨西哥比索)": 449.0,
-      "月销量": 300,
+      "排名": 60,
+      "ASIN编号": "B0DKHHBL6S",
+      "商品名称": "狗狗抓绒保暖马甲，带拉链和双D环，反光冬季外套，适合寒冷天气，小中型犬连帽衣服",
+      "品牌": "Mihachi",
+      "评分": 4.4,
+      "评论数": 355,
+      "价格(墨西哥比索)": 536.29,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2025-09-05",
+      "在售月数": 15,
+      "变体数量": 34,
+      "卖家": "Mengqi Co., Limited",
+      "卖家类型": "第三方(中国)",
+      "卖家所在地": "中国香港",
+      "卖家详细地址": "中国香港/999077/香港/屯门/6楼A室45号房/新安街1号益寿工业大厦A及B座",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DKHHBL6S",
+      "完整详情": true
+    },
+    {
+      "排名": 61,
+      "ASIN编号": "B09WP12B7N",
+      "商品名称": "宝路 狗用羊肉味肉片湿粮包，含天然成分、蛋白质和纤维，24包，每包100克",
+      "品牌": "Pedigree",
+      "评分": 4.8,
+      "评论数": 840,
+      "价格(墨西哥比索)": 232.13,
+      "月销量": 900,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2019-09-17",
-      "在售月数": 87,
-      "变体数量": 3,
+      "上架时间": "2022-03-28",
+      "在售月数": 56,
+      "变体数量": 1,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09232RF2N",
+      "商品链接": "https://www.amazon.com.mx/dp/B09WP12B7N",
       "完整详情": true
     },
     {
-      "排名": 55,
-      "ASIN编号": "B07PY5FGR1",
-      "商品名称": "Cloralex 宠物除臭剂 3.75升",
-      "品牌": "Cloralex",
-      "评分": 4.8,
-      "评论数": 2578,
-      "价格(墨西哥比索)": 102.0,
+      "排名": 62,
+      "ASIN编号": "B07NSD6XW3",
+      "商品名称": "Nupec 小型犬老年犬干粮，2公斤，1包",
+      "品牌": "Nupec",
+      "评分": 4.9,
+      "评论数": 2318,
+      "价格(墨西哥比索)": 457.98,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 2,
+      "上架时间": "2019-03-18",
+      "在售月数": 93,
+      "变体数量": 1,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B07PY5FGR1",
+      "商品链接": "https://www.amazon.com.mx/dp/B07NSD6XW3",
       "完整详情": true
     },
     {
-      "排名": 56,
+      "排名": 63,
       "ASIN编号": "B0CPLNZZ2T",
-      "商品名称": "LUDOS宠物湿巾，猫狗日常使用，含芦荟和维生素E，80片装。",
+      "商品名称": "LUDOS宠物湿巾，犬猫日常使用，含芦荟和维生素E，80片装。",
       "品牌": "LUDOS",
       "评分": 4.7,
-      "评论数": 560,
+      "评论数": 562,
       "价格(墨西哥比索)": 39.0,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129329,201 +130449,96 @@
       "完整详情": true
     },
     {
-      "排名": 57,
-      "ASIN编号": "B0FDQTXNPS",
-      "商品名称": "小型犬毛衣，冬季保暖连体衣",
-      "品牌": "DORGKIRA",
-      "评分": 4.4,
-      "评论数": 54,
-      "价格(墨西哥比索)": 369.0,
-      "月销量": 50,
+      "排名": 64,
+      "ASIN编号": "B0H8NZT7Z8",
+      "商品名称": "狗狗圣诞针织毛衣（红色，XXL）",
+      "品牌": "suanzi",
+      "评分": 2.7,
+      "评论数": 23,
+      "价格(墨西哥比索)": 279.0,
+      "月销量": 300,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-06-19",
-      "在售月数": 18,
-      "变体数量": 9,
-      "卖家": "SHENCAIDZ",
-      "卖家类型": "第三方(中国)",
+      "上架时间": "2026-07-13",
+      "在售月数": 5,
+      "变体数量": 5,
+      "卖家": "SUANZI-MX",
+      "卖家类型": "品牌方(中国)",
       "卖家所在地": "中国",
-      "卖家详细地址": "中国/518129/广东省/深圳市/象角塘社区象角塘坳背窝第四工业区4号厂房401/龙岗区坂田街道",
+      "卖家详细地址": "中国/516086/广东省/惠州/雅晟轩1栋7层03号房（仅限办公）/大亚湾澳头中兴五路152号",
       "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0FDQTXNPS",
+      "商品链接": "https://www.amazon.com.mx/dp/B0H8NZT7Z8",
       "完整详情": true
     },
     {
-      "排名": 58,
-      "ASIN编号": "B0FLCYVLLY",
-      "商品名称": "大型犬毛绒毛衣，宠物柔软双面抓绒连帽卫衣，外套，羊羔绒连帽衫，黑色，XL码",
-      "品牌": "QDYU",
-      "评分": 4.1,
-      "评论数": 912,
-      "价格(墨西哥比索)": 175.0,
-      "月销量": 50,
+      "排名": 65,
+      "ASIN编号": "B0H4H14X5D",
+      "商品名称": "狗狗格子连帽卫衣，宠物连帽卫衣",
+      "品牌": "BYHANG",
+      "评分": 4.4,
+      "评论数": 19,
+      "价格(墨西哥比索)": 239.0,
+      "月销量": 300,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-09-23",
-      "在售月数": 14,
-      "变体数量": 33,
-      "卖家": "Feishunsheng Direct",
-      "卖家类型": "第三方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/415211/湖南/常德/临澧县/修梅镇林家垭村福八组",
-      "配送方式": "",
-      "商品链接": "https://www.amazon.com.mx/dp/B0FLCYVLLY",
+      "上架时间": "2026-06-08",
+      "在售月数": 6,
+      "变体数量": 5,
+      "卖家": "BYHANG-MX",
+      "卖家类型": "品牌方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0H4H14X5D",
       "完整详情": true
     },
     {
-      "排名": 59,
-      "ASIN编号": "B003CLAJ1E",
-      "商品名称": "希尔思科学配方小型迷你颗粒老年犬鸡肉味狗粮2Kg",
-      "品牌": "Hill's Science Diet",
+      "排名": 66,
+      "ASIN编号": "B07PY5FGR1",
+      "商品名称": "Cloralex宠物除臭剂 3.75升",
+      "品牌": "Cloralex",
       "评分": 4.8,
-      "评论数": 3351,
-      "价格(墨西哥比索)": 505.68,
+      "评论数": 2579,
+      "价格(墨西哥比索)": 102.0,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-12-05",
-      "在售月数": 108,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B003CLAJ1E",
-      "完整详情": true
-    },
-    {
-      "排名": 60,
-      "ASIN编号": "B0FH52YZ7F",
-      "商品名称": "狗狗毛毯，宠物双面柔软保暖毯，防水狗毯，沙发和床铺保护垫 - 适合小型、中型、大型犬，可水洗（灰色，XL（150*125cm））",
-      "品牌": "TAGNEFLOR",
-      "评分": 3.2,
-      "评论数": 49,
-      "价格(墨西哥比索)": 498.0,
-      "月销量": null,
-      "销量依据": "",
       "上架时间": "",
       "在售月数": null,
-      "变体数量": 13,
-      "卖家": "CDDZI",
-      "卖家类型": "第三方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/518129/广东省/龙岗区/深圳市/第四工业区4号厂房501/坂田街道象角塘社区象角塘坳背窝",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0FH52YZ7F",
-      "完整详情": true
-    },
-    {
-      "排名": 61,
-      "ASIN编号": "B0153V47YU",
-      "商品名称": "Nupec 小型犬幼犬狗粮，含维生素E和硒，2公斤装",
-      "品牌": "Nupec",
-      "评分": 4.8,
-      "评论数": 3204,
-      "价格(墨西哥比索)": 401.0,
-      "月销量": 800,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2015-10-06",
-      "在售月数": 134,
-      "变体数量": 1,
+      "变体数量": 2,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0153V47YU",
+      "商品链接": "https://www.amazon.com.mx/dp/B07PY5FGR1",
       "完整详情": true
     },
     {
-      "排名": 62,
-      "ASIN编号": "B0D13S3C8V",
-      "商品名称": "Feandrea 狗床，矫形波浪海绵，106x76x16厘米",
+      "排名": 67,
+      "ASIN编号": "B088BH2WLC",
+      "商品名称": "FEANDREA 狗床，毛绒垫，直径60厘米，灰色",
       "品牌": "Feandrea",
-      "评分": 4.6,
-      "评论数": 1002,
-      "价格(墨西哥比索)": 999.99,
-      "月销量": 200,
+      "评分": 4.3,
+      "评论数": 6010,
+      "价格(墨西哥比索)": 349.99,
+      "月销量": 300,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-04-08",
-      "在售月数": 32,
-      "变体数量": 5,
+      "上架时间": "2020-07-22",
+      "在售月数": 77,
+      "变体数量": 11,
       "卖家": "COWIT MX",
       "卖家类型": "第三方",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0D13S3C8V",
+      "商品链接": "https://www.amazon.com.mx/dp/B088BH2WLC",
       "完整详情": true
     },
     {
-      "排名": 63,
-      "ASIN编号": "B08B1W7YSB",
-      "商品名称": "Medical Solution 狗用伊丽莎白圈 1号 22厘米",
-      "品牌": "Fancy Pets",
-      "评分": 4.4,
-      "评论数": 3169,
-      "价格(墨西哥比索)": 77.71,
-      "月销量": 100,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2020-06-11",
-      "在售月数": 78,
-      "变体数量": 11,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B08B1W7YSB",
-      "完整详情": true
-    },
-    {
-      "排名": 64,
-      "ASIN编号": "B0CG2VF5NV",
-      "商品名称": "Ring 室内云台摄像头（Pan-Tilt Indoor Cam）| 360°全景视角，尽览各角度，高清视频与双向音频（最新型号）| 白色",
-      "品牌": "Ring",
-      "评分": 4.6,
-      "评论数": 1052,
-      "价格(墨西哥比索)": 1349.0,
-      "月销量": 2000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 5,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CG2VF5NV",
-      "完整详情": true
-    },
-    {
-      "排名": 65,
-      "ASIN编号": "B01FKNX3FU",
-      "商品名称": "Ganador 成犬小型犬粮 20公斤 蓝色",
-      "品牌": "Ganador",
-      "评分": 4.8,
-      "评论数": 1589,
-      "价格(墨西哥比索)": 971.54,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-11-24",
-      "在售月数": 120,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B01FKNX3FU",
-      "完整详情": true
-    },
-    {
-      "排名": 66,
+      "排名": 68,
       "ASIN编号": "B077PTWTJR",
       "商品名称": "Fancy Pets Medical Solutions 止痒舒缓喷雾 125毫升",
       "品牌": "Fancy Pets",
       "评分": 4.5,
-      "评论数": 1636,
+      "评论数": 1639,
       "价格(墨西哥比索)": 68.08,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129539,156 +130554,9 @@
       "完整详情": true
     },
     {
-      "排名": 67,
-      "ASIN编号": "B08WLPDWV6",
-      "商品名称": "Barkys Biscuit 狗狗零食含 Omega 3 和 6，2.5 千克",
-      "品牌": "Cowjag",
-      "评分": 4.8,
-      "评论数": 1005,
-      "价格(墨西哥比索)": 375.0,
-      "月销量": 800,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2021-02-15",
-      "在售月数": 70,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B08WLPDWV6",
-      "完整详情": true
-    },
-    {
-      "排名": 68,
-      "ASIN编号": "B0723HRWJW",
-      "商品名称": "Nature's Miracle 犬用顽固污渍异味强效去除剂 946ml",
-      "品牌": "Nature's Miracle",
-      "评分": 4.4,
-      "评论数": 23972,
-      "价格(墨西哥比索)": 299.0,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-06-29",
-      "在售月数": 113,
-      "变体数量": 3,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0723HRWJW",
-      "完整详情": true
-    },
-    {
       "排名": 69,
-      "ASIN编号": "B0DWFG77GY",
-      "商品名称": "中小型犬保暖衣物 XXXL",
-      "品牌": "CHENGBAO",
-      "评分": 3.3,
-      "评论数": 135,
-      "价格(墨西哥比索)": 259.0,
-      "月销量": 50,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-02-07",
-      "在售月数": 22,
-      "变体数量": 9,
-      "卖家": "GUTONG",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DWFG77GY",
-      "完整详情": true
-    },
-    {
-      "排名": 70,
-      "ASIN编号": "B0DC2QPR5B",
-      "商品名称": "DASKING 狗狗玩具，啃咬玩具，狗狗绳结玩具，玩耍清洁牙齿，狗狗玩具套装，狗狗互动玩具",
-      "品牌": "DASKING",
-      "评分": 4.7,
-      "评论数": 213,
-      "价格(墨西哥比索)": 298.0,
-      "月销量": 800,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-08-03",
-      "在售月数": 28,
-      "变体数量": 1,
-      "卖家": "DASKING",
-      "卖家类型": "品牌方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/518000/广东省/宝安区/深圳市/西乡街道固兴社区航城大道/华丰国际机器人福森产业园D栋306",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DC2QPR5B",
-      "完整详情": true
-    },
-    {
-      "排名": 71,
-      "ASIN编号": "B0FKB4H9M4",
-      "商品名称": "狗狗外套，防水防风夹克，宠物反光背心，保暖极地雪衣，适合中大型犬（黑色，5XL）",
-      "品牌": "HETIE",
-      "评分": 4.5,
-      "评论数": 104,
-      "价格(墨西哥比索)": 498.0,
-      "月销量": 100,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-07-29",
-      "在售月数": 16,
-      "变体数量": 7,
-      "卖家": "HETIE-MX",
-      "卖家类型": "品牌方(中国香港)",
-      "卖家所在地": "中国香港",
-      "卖家详细地址": "中国香港/999077/香港/红磡,九龙,/409-M10室,A座,红磡/商业中心,马头围道39号,",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0FKB4H9M4",
-      "完整详情": true
-    },
-    {
-      "排名": 72,
-      "ASIN编号": "B0CN7CRSLH",
-      "商品名称": "Raganet 宠物罩，汽车座椅套、沙发套，适合猫狗，适用于后排座椅、后备箱或沙发，尺寸：137*147*40cm，防水（全黑）",
-      "品牌": "Raganet",
-      "评分": 4.2,
-      "评论数": 1836,
-      "价格(墨西哥比索)": 198.0,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 2,
-      "卖家": "Raga Basics",
-      "卖家类型": "第三方(墨西哥)",
-      "卖家所在地": "墨西哥",
-      "卖家详细地址": "墨西哥/52790/墨西哥州/维斯基卢坎-德戈亚多/多斯里奥斯/维森特·格雷罗大道",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CN7CRSLH",
-      "完整详情": true
-    },
-    {
-      "排名": 73,
-      "ASIN编号": "B0CSTH1C24",
-      "商品名称": "Fancy Pets Rizzo 狗床，带防水垫，加厚耐用易清洁，84×73 厘米，灰黑色",
-      "品牌": "Fancy Pets",
-      "评分": 4.6,
-      "评论数": 197,
-      "价格(墨西哥比索)": 443.21,
-      "月销量": 200,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-01-19",
-      "在售月数": 35,
-      "变体数量": 9,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CSTH1C24",
-      "完整详情": true
-    },
-    {
-      "排名": 74,
       "ASIN编号": "B07BDVS94Q",
-      "商品名称": "Perfect Sense 成犬粮 SB 3千克",
+      "商品名称": "Perfect Sense 成犬粮 SB 3 kg",
       "品牌": "Perfect Sense",
       "评分": 4.7,
       "评论数": 863,
@@ -129707,244 +130575,13 @@
       "完整详情": true
     },
     {
-      "排名": 75,
-      "ASIN编号": "B0DL98VSFP",
-      "商品名称": "540个带分配器和夹子的薰衣草香便便袋",
-      "品牌": "ESRAIN",
-      "评分": 4.8,
-      "评论数": 397,
-      "价格(墨西哥比索)": 298.99,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 1,
-      "卖家": "ESRAIN",
-      "卖家类型": "品牌方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/518108/广东/宝安区/深圳市/金凯进厂区厂房一C403/石岩街道石龙社区",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DL98VSFP",
-      "完整详情": true
-    },
-    {
-      "排名": 76,
-      "ASIN编号": "B09WP12B7N",
-      "商品名称": "宝路 狗用湿粮包 羊肉味肉片 含天然食材、蛋白质和纤维 24包 每包100g",
-      "品牌": "Pedigree",
-      "评分": 4.8,
-      "评论数": 837,
-      "价格(墨西哥比索)": 232.13,
-      "月销量": 900,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-03-28",
-      "在售月数": 56,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09WP12B7N",
-      "完整详情": true
-    },
-    {
-      "排名": 77,
-      "ASIN编号": "B0FSYB5W45",
-      "商品名称": "2只装狗狗可调节耳罩，黑色，护耳头套，静音安抚设计，适用于洗澡和美容",
-      "品牌": "OSALOLO",
-      "评分": 4.0,
-      "评论数": 75,
-      "价格(墨西哥比索)": 239.0,
-      "月销量": 100,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-09-27",
-      "在售月数": 14,
-      "变体数量": 3,
-      "卖家": "Bestway-to-go",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0FSYB5W45",
-      "完整详情": true
-    },
-    {
-      "排名": 78,
-      "ASIN编号": "B074M2D1LJ",
-      "商品名称": "Perfect Sense 中大型成年犬优质狗粮 MLB 15kg - 100%天然，含Omega 3、益生元和抗氧化剂 - 高消化率",
-      "品牌": "Perfect Sense",
-      "评分": 4.6,
-      "评论数": 734,
-      "价格(墨西哥比索)": 1550.0,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-08-06",
-      "在售月数": 112,
-      "变体数量": 3,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B074M2D1LJ",
-      "完整详情": true
-    },
-    {
-      "排名": 79,
-      "ASIN编号": "B09V3K7SKQ",
-      "商品名称": "宝路高蛋白成犬狗粮，牛肉鸡肉味，含维生素和Omega-6的全价犬粮，18千克",
-      "品牌": "Pedigree",
-      "评分": 4.7,
-      "评论数": 814,
-      "价格(墨西哥比索)": 640.32,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-03-08",
-      "在售月数": 57,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09V3K7SKQ",
-      "完整详情": true
-    },
-    {
-      "排名": 80,
-      "ASIN编号": "B09KQVCC67",
-      "商品名称": "Nature's Miracle 狗狗尿液及污渍酶分解剂 946毫升",
-      "品牌": "Nature's Miracle",
-      "评分": 4.3,
-      "评论数": 5073,
-      "价格(墨西哥比索)": 315.0,
-      "月销量": 1000,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2021-11-01",
-      "在售月数": 61,
-      "变体数量": 3,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B09KQVCC67",
-      "完整详情": true
-    },
-    {
-      "排名": 81,
-      "ASIN编号": "B075NLFVGS",
-      "商品名称": "西莎 成犬湿粮包 羊肉蔬菜味 75g×24包",
-      "品牌": "Cesar",
-      "评分": 4.8,
-      "评论数": 363,
-      "价格(墨西哥比索)": 239.3,
-      "月销量": 500,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2017-09-11",
-      "在售月数": 111,
-      "变体数量": 2,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B075NLFVGS",
-      "完整详情": true
-    },
-    {
-      "排名": 82,
-      "ASIN编号": "B0HGMCPJJ1",
-      "商品名称": "狗狗背心，宠物可调节抓绒衣，舒适，蓝色：XL",
-      "品牌": "AKASENKO",
-      "评分": null,
-      "评论数": null,
-      "价格(墨西哥比索)": 398.0,
-      "月销量": null,
-      "销量依据": "",
-      "上架时间": "2026-08-26",
-      "在售月数": 3,
-      "变体数量": 5,
-      "卖家": "BXL-SH",
-      "卖家类型": "第三方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/518129/广东省/龙岗区/深圳市/象角塘坳背窝第四工业区4号厂房301/坂田街道象角塘社区",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0HGMCPJJ1",
-      "完整详情": true
-    },
-    {
-      "排名": 83,
-      "ASIN编号": "B0BPN22XQT",
-      "商品名称": "Platina Plus 宠物异味去除剂 - 超浓缩 - 可洗100次 - 去除污渍 - 适用于室外、室内、织物和家具（500ml）",
-      "品牌": "PLATINA",
-      "评分": 4.5,
-      "评论数": 998,
-      "价格(墨西哥比索)": 290.0,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 1,
-      "卖家": "USA Detergente",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0BPN22XQT",
-      "完整详情": true
-    },
-    {
-      "排名": 84,
-      "ASIN编号": "B0F2M6YFMW",
-      "商品名称": "2合1猫狗指甲剪，带LED灯和指甲锉，照亮指甲或血线，确保安全修剪，避免过度剪切，快速裁剪，易于操作。",
-      "品牌": "MXHIGO",
-      "评分": 4.4,
-      "评论数": 130,
-      "价格(墨西哥比索)": 109.86,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-03-27",
-      "在售月数": 20,
-      "变体数量": 2,
-      "卖家": "MXHIGO",
-      "卖家类型": "品牌方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/314016/浙江省/嘉兴市/王江泾镇范滩村1组严家浜10号/秀洲区",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0F2M6YFMW",
-      "完整详情": true
-    },
-    {
-      "排名": 85,
-      "ASIN编号": "B0CYV545ZP",
-      "商品名称": "宝路高蛋白成犬狗粮 牛肉鸡肉味 10kg",
-      "品牌": "Pedigree",
-      "评分": 4.8,
-      "评论数": 134,
-      "价格(墨西哥比索)": 357.84,
-      "月销量": 400,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-03-22",
-      "在售月数": 32,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CYV545ZP",
-      "完整详情": true
-    },
-    {
-      "排名": 86,
+      "排名": 70,
       "ASIN编号": "B0D81FZFBS",
-      "商品名称": "Ganador Premium 鸡肉三文鱼湿狗粮",
+      "商品名称": "Ganador优质鸡肉三文鱼狗湿粮",
       "品牌": "Ganador",
       "评分": 4.6,
-      "评论数": 181,
-      "价格(墨西哥比索)": 242.0,
+      "评论数": 182,
+      "价格(墨西哥比索)": 231.0,
       "月销量": 800,
       "销量依据": "亚马逊官方(上月购买量)",
       "上架时间": "2024-06-25",
@@ -129959,12 +130596,243 @@
       "完整详情": true
     },
     {
-      "排名": 87,
+      "排名": 71,
+      "ASIN编号": "B09232RF2N",
+      "商品名称": "Perfect Sense 老年犬粮 3kg | 含氨基葡萄糖和软骨素的天然犬粮颗粒 | 适合老年犬 | 小型犬",
+      "品牌": "Perfect Sense",
+      "评分": 4.7,
+      "评论数": 734,
+      "价格(墨西哥比索)": 449.0,
+      "月销量": 300,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2019-09-17",
+      "在售月数": 87,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B09232RF2N",
+      "完整详情": true
+    },
+    {
+      "排名": 72,
+      "ASIN编号": "B074M2D1LJ",
+      "商品名称": "Perfect Sense 优质成犬粮 中大型犬 15公斤 - 100%天然，含欧米伽3、益生元和抗氧化剂 - 高消化性",
+      "品牌": "Perfect Sense",
+      "评分": 4.6,
+      "评论数": 734,
+      "价格(墨西哥比索)": 1599.0,
+      "月销量": 400,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-08-06",
+      "在售月数": 112,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B074M2D1LJ",
+      "完整详情": true
+    },
+    {
+      "排名": 73,
+      "ASIN编号": "B0F2M6YFMW",
+      "商品名称": "2合1猫狗指甲剪，带LED灯和指甲锉，可照亮指甲或血线，安全修剪避免剪过头，快速轻松修剪",
+      "品牌": "MXHIGO",
+      "评分": 4.4,
+      "评论数": 130,
+      "价格(墨西哥比索)": 149.99,
+      "月销量": 400,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-03-27",
+      "在售月数": 20,
+      "变体数量": 2,
+      "卖家": "MXHIGO",
+      "卖家类型": "品牌方(中国)",
+      "卖家所在地": "中国",
+      "卖家详细地址": "中国/314016/浙江省/嘉兴市/王江泾镇范滩村1组严家浜10号/秀洲区",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0F2M6YFMW",
+      "完整详情": true
+    },
+    {
+      "排名": 74,
+      "ASIN编号": "B0BPN22XQT",
+      "商品名称": "Platina Plus 宠物异味去除剂 - 超浓缩 - 可洗涤100次 - 去污渍 - 适用于室内外、织物及家具（500ml）",
+      "品牌": "PLATINA",
+      "评分": 4.5,
+      "评论数": 1001,
+      "价格(墨西哥比索)": 290.0,
+      "月销量": 700,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": 1,
+      "卖家": "USA Detergente",
+      "卖家类型": "第三方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/66420/新莱昂/圣尼古拉斯德洛斯加尔萨/商铺/巴拉甘大道205号 大学村社区",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0BPN22XQT",
+      "完整详情": true
+    },
+    {
+      "排名": 75,
+      "ASIN编号": "B01FKNX3FU",
+      "商品名称": "Ganador 小型犬成犬粮 20公斤 蓝色",
+      "品牌": "Ganador",
+      "评分": 4.8,
+      "评论数": 1590,
+      "价格(墨西哥比索)": 1025.0,
+      "月销量": 1000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-11-24",
+      "在售月数": 121,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B01FKNX3FU",
+      "完整详情": true
+    },
+    {
+      "排名": 76,
+      "ASIN编号": "B0723HRWJW",
+      "商品名称": "Nature's Miracle 狗狗顽固污渍异味强效去除剂 946ml",
+      "品牌": "Nature's Miracle",
+      "评分": 4.4,
+      "评论数": 23990,
+      "价格(墨西哥比索)": 299.0,
+      "月销量": 1000,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2017-06-29",
+      "在售月数": 113,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0723HRWJW",
+      "完整详情": true
+    },
+    {
+      "排名": 77,
+      "ASIN编号": "B0BBSK2RSM",
+      "商品名称": "宝路高蛋白成犬粮，24袋装，猪肉牛肉味，每袋85克，含蛋白质、抗氧化剂和维生素E",
+      "品牌": "Pedigree",
+      "评分": 4.8,
+      "评论数": 645,
+      "价格(墨西哥比索)": 212.78,
+      "月销量": 800,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2022-08-24",
+      "在售月数": 52,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0BBSK2RSM",
+      "完整详情": true
+    },
+    {
+      "排名": 78,
+      "ASIN编号": "B017JILGQM",
+      "商品名称": "Fancy Pets 狗用防牙垢口腔喷雾 125毫升",
+      "品牌": "Fancy Pets",
+      "评分": 4.5,
+      "评论数": 2818,
+      "价格(墨西哥比索)": 38.93,
+      "月销量": 700,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B017JILGQM",
+      "完整详情": true
+    },
+    {
+      "排名": 79,
+      "ASIN编号": "B0DC2QPR5B",
+      "商品名称": "DASKING 狗狗玩具 啃咬玩具 狗狗绳结玩具 可玩耍洁齿 狗玩具套装 互动狗狗玩具",
+      "品牌": "DASKING",
+      "评分": 4.7,
+      "评论数": 215,
+      "价格(墨西哥比索)": 298.0,
+      "月销量": 800,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2024-08-03",
+      "在售月数": 28,
+      "变体数量": 1,
+      "卖家": "DASKING",
+      "卖家类型": "品牌方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DC2QPR5B",
+      "完整详情": true
+    },
+    {
+      "排名": 80,
+      "ASIN编号": "B0153V47YU",
+      "商品名称": "Nupec 小型犬幼犬粮 含维生素E和硒 2kg",
+      "品牌": "Nupec",
+      "评分": 4.8,
+      "评论数": 3206,
+      "价格(墨西哥比索)": 400.98,
+      "月销量": 800,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2015-10-06",
+      "在售月数": 134,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0153V47YU",
+      "完整详情": true
+    },
+    {
+      "排名": 81,
+      "ASIN编号": "B0CLT84D57",
+      "商品名称": "Fancy Pets Rizzo 狗床，带防水垫，加厚耐用易清洁，84×73 厘米，蓝黑色",
+      "品牌": "Fancy Pets",
+      "评分": 4.6,
+      "评论数": 199,
+      "价格(墨西哥比索)": 388.99,
+      "月销量": 200,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2023-10-25",
+      "在售月数": 37,
+      "变体数量": 9,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CLT84D57",
+      "完整详情": true
+    },
+    {
+      "排名": 82,
       "ASIN编号": "B097XKNS73",
-      "商品名称": "普瑞纳Pro Plan Optistart成犬湿粮 肉味 24包×85g",
+      "商品名称": "普瑞纳冠能 Optistart 成犬湿粮 肉味 24包 85g",
       "品牌": "PURINA",
       "评分": 4.7,
-      "评论数": 1583,
+      "评论数": 1584,
       "价格(墨西哥比索)": 630.0,
       "月销量": 500,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129980,12 +130848,12 @@
       "完整详情": true
     },
     {
-      "排名": 88,
+      "排名": 83,
       "ASIN编号": "B01M8G9HYE",
-      "商品名称": "Nupec PENU7138 - AAAAAA 犬用放松奖励零食，180克（包装可能有所不同）",
+      "商品名称": "Nupec PENU7138 - AAAAAA Relax 犬用零食，180克（包装可能有所不同）",
       "品牌": "Nupec",
       "评分": 4.6,
-      "评论数": 5547,
+      "评论数": 5550,
       "价格(墨西哥比索)": 143.21,
       "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
@@ -129993,162 +130861,99 @@
       "在售月数": 121,
       "变体数量": 1,
       "卖家": "",
-      "卖家类型": "第三方(墨西哥)",
-      "卖家所在地": "墨西哥",
-      "卖家详细地址": "墨西哥/11580/墨西哥城/墨西哥城/11层和12层/马里亚诺·埃斯科韦多大道，555号，内部",
+      "卖家类型": "",
+      "卖家所在地": "",
+      "卖家详细地址": "",
       "配送方式": "",
       "商品链接": "https://www.amazon.com.mx/dp/B01M8G9HYE",
       "完整详情": true
     },
     {
-      "排名": 89,
-      "ASIN编号": "B09Z6QHGTG",
-      "商品名称": "猫狗LED灯指甲剪：照亮指甲或血线，修剪更安全。超锋利刀片适合厚指甲，快速感应避免过度修剪。适合猫狗使用。",
-      "品牌": "Elvess",
+      "排名": 84,
+      "ASIN编号": "B09V3K7SKQ",
+      "商品名称": "宝路高蛋白成犬狗粮，牛肉鸡肉味，含高蛋白、维生素和Omega 6的全价犬粮，18 kg",
+      "品牌": "Pedigree",
       "评分": 4.7,
-      "评论数": 1793,
-      "价格(墨西哥比索)": 195.65,
-      "月销量": 700,
+      "评论数": 814,
+      "价格(墨西哥比索)": 640.32,
+      "月销量": 800,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-04-29",
-      "在售月数": 55,
+      "上架时间": "2022-03-08",
+      "在售月数": 57,
       "变体数量": 1,
-      "卖家": "elvess",
-      "卖家类型": "品牌方(墨西哥)",
-      "卖家所在地": "墨西哥",
-      "卖家详细地址": "墨西哥/518000/广东/深圳/龙岗区龙城街道爱联社区金花街73号301",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B09Z6QHGTG",
-      "完整详情": true
-    },
-    {
-      "排名": 90,
-      "ASIN编号": "B0G38BCPWK",
-      "商品名称": "48片公犬一次性尿裤（蓝色-公犬，M，48片/件）",
-      "品牌": "Genérico",
-      "评分": 3.9,
-      "评论数": 12,
-      "价格(墨西哥比索)": 409.0,
-      "月销量": 100,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2026-11-25",
-      "在售月数": 1,
-      "变体数量": 7,
-      "卖家": "PRECISIÓN DISEÑO Y COMERCIO",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0G38BCPWK",
-      "完整详情": true
-    },
-    {
-      "排名": 91,
-      "ASIN编号": "B0CZPKZSWJ",
-      "商品名称": "Fancy Pets 黑色绳索狗牵引绳 1.60米",
-      "品牌": "Fancy Pets",
-      "评分": 4.5,
-      "评论数": 525,
-      "价格(墨西哥比索)": 129.0,
-      "月销量": 300,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-04-02",
-      "在售月数": 32,
-      "变体数量": 4,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CZPKZSWJ",
+      "商品链接": "https://www.amazon.com.mx/dp/B09V3K7SKQ",
       "完整详情": true
     },
     {
-      "排名": 92,
-      "ASIN编号": "B0DHCSMYLP",
-      "商品名称": "XUANNIAO 狗狗寒冷天气外套 保暖冬季夹克 复古反光防水防风背心（红色，M码）",
-      "品牌": "XUANNIAO",
-      "评分": 4.4,
-      "评论数": 189,
-      "价格(墨西哥比索)": 350.99,
+      "排名": 85,
+      "ASIN编号": "B08WLPDWV6",
+      "商品名称": "Barkys Biscuit 含Omega 3和6的狗狗零食 2.5 kg",
+      "品牌": "Cowjag",
+      "评分": 4.8,
+      "评论数": 1006,
+      "价格(墨西哥比索)": 375.0,
+      "月销量": 800,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2021-02-15",
+      "在售月数": 70,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B08WLPDWV6",
+      "完整详情": true
+    },
+    {
+      "排名": 86,
+      "ASIN编号": "B0FLDD6CGL",
+      "商品名称": "大型犬毛绒毛衣，双面绒柔软宠物毛衣，宠物外套，Sherpa连帽卫衣（黑色-XXL）",
+      "品牌": "QDYU",
+      "评分": 4.1,
+      "评论数": 915,
+      "价格(墨西哥比索)": 180.0,
       "月销量": 50,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-09-18",
-      "在售月数": 27,
-      "变体数量": 10,
-      "卖家": "Besda2018",
+      "上架时间": "2025-09-24",
+      "在售月数": 14,
+      "变体数量": 33,
+      "卖家": "Maohuilan",
       "卖家类型": "第三方(中国)",
       "卖家所在地": "中国",
-      "卖家详细地址": "中国/621000/四川/高新区/绵阳市/石桥铺绵阳高新国际创意联邦电商产业园7栋3楼308号",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DHCSMYLP",
+      "卖家详细地址": "中国/336000/江西/宜春市/218号国际商贸城8栋6号2楼/袁州区锦绣大道",
+      "配送方式": "",
+      "商品链接": "https://www.amazon.com.mx/dp/B0FLDD6CGL",
       "完整详情": true
     },
     {
-      "排名": 93,
-      "ASIN编号": "B01A1DJ4GG",
-      "商品名称": "普瑞纳Beneful原味肉味成犬迷你/小型犬粮4公斤",
-      "品牌": "PURINA",
-      "评分": 4.8,
-      "评论数": 1514,
-      "价格(墨西哥比索)": 344.0,
-      "月销量": 1000,
+      "排名": 87,
+      "ASIN编号": "B08B1XD455",
+      "商品名称": "Medical Solutions Fancy Pets 猫狗可调节伊丽莎白圈 – 术后防护防止舔咬抓挠伤口 – 2号（25厘米）",
+      "品牌": "Fancy Pets",
+      "评分": 4.4,
+      "评论数": 3170,
+      "价格(墨西哥比索)": 95.21,
+      "月销量": 100,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2015-12-31",
-      "在售月数": 131,
-      "变体数量": 1,
+      "上架时间": "2020-06-11",
+      "在售月数": 78,
+      "变体数量": 11,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B01A1DJ4GG",
+      "商品链接": "https://www.amazon.com.mx/dp/B08B1XD455",
       "完整详情": true
     },
     {
-      "排名": 94,
-      "ASIN编号": "B01EY98NDS",
-      "商品名称": "Nupec 敏感型狗粮，过敏控制，15公斤装",
-      "品牌": "Nupec",
-      "评分": 4.8,
-      "评论数": 2281,
-      "价格(墨西哥比索)": 2091.45,
-      "月销量": 600,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2016-05-18",
-      "在售月数": 127,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B01EY98NDS",
-      "完整详情": true
-    },
-    {
-      "排名": 95,
-      "ASIN编号": "B0BBSG79MX",
-      "商品名称": "宝路 - 高蛋白成犬粮，牛肉鸡肉味，24包，每包85克，含蛋白质、抗氧化剂和维生素E",
-      "品牌": "Pedigree",
-      "评分": 4.8,
-      "评论数": 1242,
-      "价格(墨西哥比索)": 288.0,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2022-08-24",
-      "在售月数": 51,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B0BBSG79MX",
-      "完整详情": true
-    },
-    {
-      "排名": 96,
+      "排名": 88,
       "ASIN编号": "B0CDYWTMRM",
       "商品名称": "普瑞纳康多乐强化营养牛肉鸡肉成犬粮18公斤",
       "品牌": "Dog Chow",
@@ -130169,87 +130974,255 @@
       "完整详情": true
     },
     {
-      "排名": 97,
-      "ASIN编号": "B017JILGQM",
-      "商品名称": "Fancy Pets 狗用洁齿喷雾 125毫升 防牙垢",
-      "品牌": "Fancy Pets",
-      "评分": 4.5,
-      "评论数": 2818,
-      "价格(墨西哥比索)": 38.93,
-      "月销量": 700,
+      "排名": 89,
+      "ASIN编号": "B09KQVCC67",
+      "商品名称": "Nature's Miracle 狗用尿液污渍酶解清除剂 946毫升",
+      "品牌": "Nature's Miracle",
+      "评分": 4.3,
+      "评论数": 5098,
+      "价格(墨西哥比索)": 315.0,
+      "月销量": 1000,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "",
-      "在售月数": null,
-      "变体数量": 1,
-      "卖家": "Amazon México",
-      "卖家类型": "亚马逊自营",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B017JILGQM",
-      "完整详情": true
-    },
-    {
-      "排名": 98,
-      "ASIN编号": "B0DQW1YXG5",
-      "商品名称": "Feandrea 中型犬床，76 x 51 x 18 厘米，加高边缘",
-      "品牌": "Feandrea",
-      "评分": 4.5,
-      "评论数": 776,
-      "价格(墨西哥比索)": 639.99,
-      "月销量": 700,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2025-04-21",
-      "在售月数": 20,
-      "变体数量": 9,
-      "卖家": "COWIT MX",
-      "卖家类型": "第三方",
-      "卖家所在地": "",
-      "卖家详细地址": "",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0DQW1YXG5",
-      "完整详情": true
-    },
-    {
-      "排名": 99,
-      "ASIN编号": "B098JZ9ZFP",
-      "商品名称": "Fancy Pets 狗狗训练尿垫 Ultimate Pad 竹炭活性炭 56×50厘米 高吸收 除臭 内置诱导剂 防漏边 14片",
-      "品牌": "Fancy Pets",
-      "评分": 4.6,
-      "评论数": 452,
-      "价格(墨西哥比索)": 154.99,
-      "月销量": 300,
-      "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2021-07-02",
-      "在售月数": 65,
+      "上架时间": "2021-11-01",
+      "在售月数": 61,
       "变体数量": 3,
       "卖家": "Amazon México",
       "卖家类型": "亚马逊自营",
       "卖家所在地": "",
       "卖家详细地址": "",
       "配送方式": "亚马逊自营配送",
-      "商品链接": "https://www.amazon.com.mx/dp/B098JZ9ZFP",
+      "商品链接": "https://www.amazon.com.mx/dp/B09KQVCC67",
+      "完整详情": true
+    },
+    {
+      "排名": 90,
+      "ASIN编号": "B0H26VP8B9",
+      "商品名称": "Dogelthy Gastro Aid 犬用益生元益生菌补充剂",
+      "品牌": "Dogelthy",
+      "评分": 4.7,
+      "评论数": 153,
+      "价格(墨西哥比索)": 429.0,
+      "月销量": 300,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2023-08-10",
+      "在售月数": 40,
+      "变体数量": 4,
+      "卖家": "Dogelthy",
+      "卖家类型": "品牌方(墨西哥)",
+      "卖家所在地": "墨西哥",
+      "卖家详细地址": "墨西哥/45019/哈利斯科/萨波潘/五月五日延长街15号内6 圣胡安德奥科坦社区",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0H26VP8B9",
+      "完整详情": true
+    },
+    {
+      "排名": 91,
+      "ASIN编号": "B0FDQX442T",
+      "商品名称": "小型犬毛衣，冬季保暖连体衣",
+      "品牌": "DORGKIRA",
+      "评分": 4.4,
+      "评论数": 55,
+      "价格(墨西哥比索)": 369.0,
+      "月销量": 50,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-06-19",
+      "在售月数": 18,
+      "变体数量": 9,
+      "卖家": "SHENCAIDZ",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0FDQX442T",
+      "完整详情": true
+    },
+    {
+      "排名": 92,
+      "ASIN编号": "B0F83SSBC2",
+      "商品名称": "成年中大型犬成犬粮 20公斤",
+      "品牌": "Prime Care",
+      "评分": 4.6,
+      "评论数": 126,
+      "价格(墨西哥比索)": 999.0,
+      "月销量": 300,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-05-09",
+      "在售月数": 19,
+      "变体数量": 3,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0F83SSBC2",
+      "完整详情": true
+    },
+    {
+      "排名": 93,
+      "ASIN编号": "B01EY98NDS",
+      "商品名称": "Nupec 狗粮，Sensitive，过敏控制，15公斤装",
+      "品牌": "Nupec",
+      "评分": 4.8,
+      "评论数": 2282,
+      "价格(墨西哥比索)": 2091.45,
+      "月销量": 600,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2016-05-18",
+      "在售月数": 127,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B01EY98NDS",
+      "完整详情": true
+    },
+    {
+      "排名": 94,
+      "ASIN编号": "B09Y1RNQXL",
+      "商品名称": "宝路小型犬鸡肉味湿粮包，含天然成分、蛋白质和纤维，24包，每包100克",
+      "品牌": "Pedigree",
+      "评分": 4.8,
+      "评论数": 661,
+      "价格(墨西哥比索)": 232.13,
+      "月销量": 600,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2022-04-15",
+      "在售月数": 56,
+      "变体数量": 1,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B09Y1RNQXL",
+      "完整详情": true
+    },
+    {
+      "排名": 95,
+      "ASIN编号": "B0D13S3C8V",
+      "商品名称": "Feandrea 狗床，矫形波纹海绵，106×76×16 厘米",
+      "品牌": "Feandrea",
+      "评分": 4.6,
+      "评论数": 1008,
+      "价格(墨西哥比索)": 999.99,
+      "月销量": 200,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2024-04-08",
+      "在售月数": 32,
+      "变体数量": 5,
+      "卖家": "COWIT MX",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0D13S3C8V",
+      "完整详情": true
+    },
+    {
+      "排名": 96,
+      "ASIN编号": "B09Z6QHGTG",
+      "商品名称": "",
+      "品牌": "",
+      "评分": null,
+      "评论数": null,
+      "价格(墨西哥比索)": null,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "",
+      "在售月数": null,
+      "变体数量": null,
+      "卖家": "",
+      "卖家类型": "",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "",
+      "商品链接": "https://www.amazon.com.mx/dp/B09Z6QHGTG",
+      "完整详情": false
+    },
+    {
+      "排名": 97,
+      "ASIN编号": "B08C9FG8RF",
+      "商品名称": "KOOLTAIL 宠物狗麻花针织毛衣，高领保暖舒适，雪花图案防寒服，适合小中型大型犬的经典针织衫",
+      "品牌": "KOOLTAIL",
+      "评分": 4.5,
+      "评论数": 521,
+      "价格(墨西哥比索)": 554.85,
+      "月销量": null,
+      "销量依据": "",
+      "上架时间": "2020-10-10",
+      "在售月数": 74,
+      "变体数量": 5,
+      "卖家": "Amazon Estados Unidos",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B08C9FG8RF",
+      "完整详情": true
+    },
+    {
+      "排名": 98,
+      "ASIN编号": "B0DZC33MRF",
+      "商品名称": "Feandrea 三层狗狗楼梯，防滑，57x40x40厘米",
+      "品牌": "Feandrea",
+      "评分": 4.5,
+      "评论数": 2844,
+      "价格(墨西哥比索)": 589.99,
+      "月销量": 300,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2025-06-20",
+      "在售月数": 18,
+      "变体数量": 7,
+      "卖家": "COWIT MX",
+      "卖家类型": "第三方",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "FBA",
+      "商品链接": "https://www.amazon.com.mx/dp/B0DZC33MRF",
+      "完整详情": true
+    },
+    {
+      "排名": 99,
+      "ASIN编号": "B0CSTG32DK",
+      "商品名称": "Fancy Pets 尖刺橡胶狗玩具 CAC",
+      "品牌": "Fancy Pets",
+      "评分": 4.3,
+      "评论数": 118,
+      "价格(墨西哥比索)": 19.91,
+      "月销量": 400,
+      "销量依据": "亚马逊官方(上月购买量)",
+      "上架时间": "2024-01-19",
+      "在售月数": 35,
+      "变体数量": 2,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CSTG32DK",
       "完整详情": true
     },
     {
       "排名": 100,
-      "ASIN编号": "B0CPPLDGY2",
-      "商品名称": "Arien 狗用矫形床，可拆卸可水洗外套，记忆棉",
-      "品牌": "Arien",
-      "评分": 4.6,
-      "评论数": 1245,
-      "价格(墨西哥比索)": 899.0,
-      "月销量": 100,
+      "ASIN编号": "B0CZPKZSWJ",
+      "商品名称": "Fancy Pets 黑色绳索狗牵引绳 1.6米",
+      "品牌": "Fancy Pets",
+      "评分": 4.5,
+      "评论数": 525,
+      "价格(墨西哥比索)": 129.0,
+      "月销量": 300,
       "销量依据": "亚马逊官方(上月购买量)",
-      "上架时间": "2024-02-20",
-      "在售月数": 34,
-      "变体数量": 6,
-      "卖家": "Arien Life",
-      "卖家类型": "品牌方(中国)",
-      "卖家所在地": "中国",
-      "卖家详细地址": "中国/518111/广东省/龙岗区/深圳市/平湖街道上木古社区平新北路129号C栋311",
-      "配送方式": "FBA",
-      "商品链接": "https://www.amazon.com.mx/dp/B0CPPLDGY2",
+      "上架时间": "2024-04-02",
+      "在售月数": 32,
+      "变体数量": 4,
+      "卖家": "Amazon México",
+      "卖家类型": "亚马逊自营",
+      "卖家所在地": "",
+      "卖家详细地址": "",
+      "配送方式": "亚马逊自营配送",
+      "商品链接": "https://www.amazon.com.mx/dp/B0CZPKZSWJ",
       "完整详情": true
     }
   ]
